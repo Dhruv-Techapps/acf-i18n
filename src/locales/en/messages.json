@@ -131,6 +131,24 @@
   "@SIDE_PANEL__RECORDING_UNSUPPORTED": {
     "message": "Recording isn't available on this page."
   },
+  "@SIDE_PANEL__REVIEW_ASK_MESSAGE": {
+    "message": "Has Auto Clicker saved you some time? A short review on the Chrome Web Store helps other people find it."
+  },
+  "@SIDE_PANEL__REVIEW_ASK_REVIEW": {
+    "message": "Write a review"
+  },
+  "@SIDE_PANEL__REVIEW_ASK_LATER": {
+    "message": "Remind me later"
+  },
+  "@SIDE_PANEL__REVIEW_ASK_DECLINE": {
+    "message": "No thanks"
+  },
+  "@SIDE_PANEL__REVIEW_ASK_PROBLEM": {
+    "message": "Something not working?"
+  },
+  "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK": {
+    "message": "Tell us on Discord"
+  },
   "@CONTEXT_MENU__CONFIG_PAGE": {
     "message": "↗ Open Configuration Page"
   },

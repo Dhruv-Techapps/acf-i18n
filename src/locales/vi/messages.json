@@ -131,6 +131,24 @@
   "@SIDE_PANEL__RECORDING_UNSUPPORTED": {
     "message": "Bản ghi âm không có sẵn trên trang này."
   },
+  "@SIDE_PANEL__REVIEW_ASK_MESSAGE": {
+    "message": "Ứng dụng Auto Clicker đã giúp bạn tiết kiệm thời gian chưa? Một bài đánh giá ngắn trên Chrome Web Store sẽ giúp những người khác tìm thấy ứng dụng này."
+  },
+  "@SIDE_PANEL__REVIEW_ASK_REVIEW": {
+    "message": "Viết đánh giá"
+  },
+  "@SIDE_PANEL__REVIEW_ASK_LATER": {
+    "message": "Nhắc tôi sau nhé."
+  },
+  "@SIDE_PANEL__REVIEW_ASK_DECLINE": {
+    "message": "Không, cảm ơn"
+  },
+  "@SIDE_PANEL__REVIEW_ASK_PROBLEM": {
+    "message": "Có vấn đề gì vậy?"
+  },
+  "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK": {
+    "message": "Hãy cho chúng tôi biết trên Discord"
+  },
   "@CONTEXT_MENU__CONFIG_PAGE": {
     "message": "↗ Mở trang cấu hình"
   },

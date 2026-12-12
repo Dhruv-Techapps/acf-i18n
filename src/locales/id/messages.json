@@ -131,6 +131,24 @@
   "@SIDE_PANEL__RECORDING_UNSUPPORTED": {
     "message": "Rekaman tidak tersedia di halaman ini."
   },
+  "@SIDE_PANEL__REVIEW_ASK_MESSAGE": {
+    "message": "Apakah Auto Clicker telah menghemat waktu Anda? Ulasan singkat di Chrome Web Store membantu orang lain menemukannya."
+  },
+  "@SIDE_PANEL__REVIEW_ASK_REVIEW": {
+    "message": "Tulis ulasan"
+  },
+  "@SIDE_PANEL__REVIEW_ASK_LATER": {
+    "message": "Ingatkan saya nanti"
+  },
+  "@SIDE_PANEL__REVIEW_ASK_DECLINE": {
+    "message": "Tidak, terima kasih"
+  },
+  "@SIDE_PANEL__REVIEW_ASK_PROBLEM": {
+    "message": "Ada yang tidak berfungsi?"
+  },
+  "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK": {
+    "message": "Beritahu kami di Discord"
+  },
   "@CONTEXT_MENU__CONFIG_PAGE": {
     "message": "↗ Buka Halaman Konfigurasi"
   },

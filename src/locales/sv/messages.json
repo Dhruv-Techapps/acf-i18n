@@ -131,6 +131,24 @@
   "@SIDE_PANEL__RECORDING_UNSUPPORTED": {
     "message": "Inspelning är inte tillgänglig på den här sidan."
   },
+  "@SIDE_PANEL__REVIEW_ASK_MESSAGE": {
+    "message": "Har Auto Clicker sparat dig tid? En kort recension i Chrome Web Store hjälper andra att hitta den."
+  },
+  "@SIDE_PANEL__REVIEW_ASK_REVIEW": {
+    "message": "Skriv en recension"
+  },
+  "@SIDE_PANEL__REVIEW_ASK_LATER": {
+    "message": "Påminn mig senare"
+  },
+  "@SIDE_PANEL__REVIEW_ASK_DECLINE": {
+    "message": "Nej tack"
+  },
+  "@SIDE_PANEL__REVIEW_ASK_PROBLEM": {
+    "message": "Något som inte fungerar?"
+  },
+  "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK": {
+    "message": "Berätta för oss på Discord"
+  },
   "@CONTEXT_MENU__CONFIG_PAGE": {
     "message": "↗ Öppna konfigurationssidan"
   },

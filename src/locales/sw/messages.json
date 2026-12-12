@@ -131,6 +131,24 @@
   "@SIDE_PANEL__RECORDING_UNSUPPORTED": {
     "message": "Kurekodi hakupatikani kwenye ukurasa huu."
   },
+  "@SIDE_PANEL__REVIEW_ASK_MESSAGE": {
+    "message": "Je, Auto Clicker imekuokoa muda? Uhakiki mfupi kwenye Duka la Wavuti la Chrome huwasaidia watu wengine kuipata."
+  },
+  "@SIDE_PANEL__REVIEW_ASK_REVIEW": {
+    "message": "Andika ukaguzi"
+  },
+  "@SIDE_PANEL__REVIEW_ASK_LATER": {
+    "message": "Nikumbushe baadaye"
+  },
+  "@SIDE_PANEL__REVIEW_ASK_DECLINE": {
+    "message": "Hapana asante"
+  },
+  "@SIDE_PANEL__REVIEW_ASK_PROBLEM": {
+    "message": "Kuna kitu ambacho hakifanyi kazi?"
+  },
+  "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK": {
+    "message": "Tuambie kwenye Discord"
+  },
   "@CONTEXT_MENU__CONFIG_PAGE": {
     "message": "↗ Fungua Ukurasa wa Usanidi"
   },

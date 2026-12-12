@@ -131,6 +131,24 @@
   "@SIDE_PANEL__RECORDING_UNSUPPORTED": {
     "message": "इस पेज पर रिकॉर्डिंग उपलब्ध नहीं है।"
   },
+  "@SIDE_PANEL__REVIEW_ASK_MESSAGE": {
+    "message": "क्या ऑटो क्लिकर ने आपका कुछ समय बचाया है? क्रोम वेब स्टोर पर एक संक्षिप्त समीक्षा अन्य लोगों को इसे ढूंढने में मदद करती है।"
+  },
+  "@SIDE_PANEL__REVIEW_ASK_REVIEW": {
+    "message": "एक समीक्षा लिखें"
+  },
+  "@SIDE_PANEL__REVIEW_ASK_LATER": {
+    "message": "मुझे बाद में याद दिला देना।"
+  },
+  "@SIDE_PANEL__REVIEW_ASK_DECLINE": {
+    "message": "जी नहीं, धन्यवाद"
+  },
+  "@SIDE_PANEL__REVIEW_ASK_PROBLEM": {
+    "message": "कुछ काम नहीं कर रहा है?"
+  },
+  "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK": {
+    "message": "हमें डिस्कॉर्ड पर बताएं"
+  },
   "@CONTEXT_MENU__CONFIG_PAGE": {
     "message": "↗ कॉन्फ़िगरेशन पृष्ठ खोलें"
   },

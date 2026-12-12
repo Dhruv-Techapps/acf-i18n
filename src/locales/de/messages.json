@@ -131,6 +131,24 @@
   "@SIDE_PANEL__RECORDING_UNSUPPORTED": {
     "message": "Auf dieser Seite ist keine Aufnahme verfügbar."
   },
+  "@SIDE_PANEL__REVIEW_ASK_MESSAGE": {
+    "message": "Hat Ihnen Auto Clicker Zeit gespart? Eine kurze Rezension im Chrome Web Store hilft anderen Nutzern, die App zu finden."
+  },
+  "@SIDE_PANEL__REVIEW_ASK_REVIEW": {
+    "message": "Schreiben Sie eine Rezension"
+  },
+  "@SIDE_PANEL__REVIEW_ASK_LATER": {
+    "message": "Erinnere mich später daran"
+  },
+  "@SIDE_PANEL__REVIEW_ASK_DECLINE": {
+    "message": "Nein danke"
+  },
+  "@SIDE_PANEL__REVIEW_ASK_PROBLEM": {
+    "message": "Funktioniert etwas nicht?"
+  },
+  "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK": {
+    "message": "Teilt es uns auf Discord mit."
+  },
   "@CONTEXT_MENU__CONFIG_PAGE": {
     "message": "↗ Konfigurationsseite öffnen"
   },

@@ -131,6 +131,24 @@
   "@SIDE_PANEL__RECORDING_UNSUPPORTED": {
     "message": "本頁面不提供錄音。"
   },
+  "@SIDE_PANEL__REVIEW_ASK_MESSAGE": {
+    "message": "自動點擊器是否幫您節省了時間？在 Chrome 線上應用程式商店寫個簡短評價，可以幫助其他人找到它。"
+  },
+  "@SIDE_PANEL__REVIEW_ASK_REVIEW": {
+    "message": "寫評論"
+  },
+  "@SIDE_PANEL__REVIEW_ASK_LATER": {
+    "message": "稍後提醒我"
+  },
+  "@SIDE_PANEL__REVIEW_ASK_DECLINE": {
+    "message": "不，謝謝"
+  },
+  "@SIDE_PANEL__REVIEW_ASK_PROBLEM": {
+    "message": "故障了嗎？"
+  },
+  "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK": {
+    "message": "請在 Discord 上告訴我們。"
+  },
   "@CONTEXT_MENU__CONFIG_PAGE": {
     "message": "↗ 開啟設定頁面"
   },

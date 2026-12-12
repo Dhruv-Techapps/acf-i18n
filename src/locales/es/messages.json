@@ -131,6 +131,24 @@
   "@SIDE_PANEL__RECORDING_UNSUPPORTED": {
     "message": "La grabación no está disponible en esta página."
   },
+  "@SIDE_PANEL__REVIEW_ASK_MESSAGE": {
+    "message": "¿Te ha ahorrado tiempo Auto Clicker? Una breve reseña en la Chrome Web Store ayuda a otros usuarios a encontrarlo."
+  },
+  "@SIDE_PANEL__REVIEW_ASK_REVIEW": {
+    "message": "Escribe una reseña"
+  },
+  "@SIDE_PANEL__REVIEW_ASK_LATER": {
+    "message": "Recuérdamelo más tarde"
+  },
+  "@SIDE_PANEL__REVIEW_ASK_DECLINE": {
+    "message": "No, gracias"
+  },
+  "@SIDE_PANEL__REVIEW_ASK_PROBLEM": {
+    "message": "¿Algo no funciona?"
+  },
+  "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK": {
+    "message": "Cuéntanoslo en Discord."
+  },
   "@CONTEXT_MENU__CONFIG_PAGE": {
     "message": "↗ Abrir página de configuración"
   },

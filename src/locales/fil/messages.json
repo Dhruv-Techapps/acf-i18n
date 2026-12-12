@@ -131,6 +131,24 @@
   "@SIDE_PANEL__RECORDING_UNSUPPORTED": {
     "message": "Hindi available ang pagre-record sa pahinang ito."
   },
+  "@SIDE_PANEL__REVIEW_ASK_MESSAGE": {
+    "message": "Nakatipid ka ba ng oras gamit ang Auto Clicker? Isang maikling pagsusuri sa Chrome Web Store ang makakatulong sa ibang tao na mahanap ito."
+  },
+  "@SIDE_PANEL__REVIEW_ASK_REVIEW": {
+    "message": "Sumulat ng isang pagsusuri"
+  },
+  "@SIDE_PANEL__REVIEW_ASK_LATER": {
+    "message": "Paalalahanan ako mamaya"
+  },
+  "@SIDE_PANEL__REVIEW_ASK_DECLINE": {
+    "message": "Hindi, salamat"
+  },
+  "@SIDE_PANEL__REVIEW_ASK_PROBLEM": {
+    "message": "May hindi gumagana?"
+  },
+  "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK": {
+    "message": "Sabihin sa amin sa Discord"
+  },
   "@CONTEXT_MENU__CONFIG_PAGE": {
     "message": "↗ Buksan ang Pahina ng Pag-configure"
   },

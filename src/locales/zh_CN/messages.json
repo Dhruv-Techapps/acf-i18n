@@ -131,6 +131,24 @@
   "@SIDE_PANEL__RECORDING_UNSUPPORTED": {
     "message": "本页面不提供录音。"
   },
+  "@SIDE_PANEL__REVIEW_ASK_MESSAGE": {
+    "message": "自动点击器是否帮您节省了时间？在 Chrome 网上应用商店写个简短评价，可以帮助其他人找到它。"
+  },
+  "@SIDE_PANEL__REVIEW_ASK_REVIEW": {
+    "message": "写评论"
+  },
+  "@SIDE_PANEL__REVIEW_ASK_LATER": {
+    "message": "稍后提醒我"
+  },
+  "@SIDE_PANEL__REVIEW_ASK_DECLINE": {
+    "message": "不，谢谢"
+  },
+  "@SIDE_PANEL__REVIEW_ASK_PROBLEM": {
+    "message": "出现故障了吗？"
+  },
+  "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK": {
+    "message": "请在 Discord 上告诉我们。"
+  },
   "@CONTEXT_MENU__CONFIG_PAGE": {
     "message": "↗ 打开配置页面"
   },

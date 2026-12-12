@@ -131,6 +131,24 @@
   "@SIDE_PANEL__RECORDING_UNSUPPORTED": {
     "message": "Записът не е наличен на тази страница."
   },
+  "@SIDE_PANEL__REVIEW_ASK_MESSAGE": {
+    "message": "Спести ли ви Auto Clicker време? Кратък преглед в уеб магазина на Chrome помага на други хора да го намерят."
+  },
+  "@SIDE_PANEL__REVIEW_ASK_REVIEW": {
+    "message": "Напишете отзив"
+  },
+  "@SIDE_PANEL__REVIEW_ASK_LATER": {
+    "message": "Напомни ми по-късно"
+  },
+  "@SIDE_PANEL__REVIEW_ASK_DECLINE": {
+    "message": "Не, благодаря"
+  },
+  "@SIDE_PANEL__REVIEW_ASK_PROBLEM": {
+    "message": "Нещо не работи?"
+  },
+  "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK": {
+    "message": "Кажете ни в Discord"
+  },
   "@CONTEXT_MENU__CONFIG_PAGE": {
     "message": "↗ Отворете страницата с конфигурацията"
   },
