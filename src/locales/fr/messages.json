@@ -137,6 +137,9 @@
   "@SIDE_PANEL__REVIEW_ASK_REVIEW": {
     "message": "Rédiger un avis"
   },
+  "@SIDE_PANEL__REVIEW_ASK_LATER": {
+    "message": "Rappelle-moi plus tard"
+  },
   "@SIDE_PANEL__REVIEW_ASK_DECLINE": {
     "message": "Non merci"
   },

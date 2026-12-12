@@ -137,6 +137,9 @@
   "@SIDE_PANEL__REVIEW_ASK_REVIEW": {
     "message": "Kirjoita arvostelu"
   },
+  "@SIDE_PANEL__REVIEW_ASK_LATER": {
+    "message": "Muistuta minua myöhemmin"
+  },
   "@SIDE_PANEL__REVIEW_ASK_DECLINE": {
     "message": "Ei kiitos"
   },

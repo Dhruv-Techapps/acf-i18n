@@ -137,6 +137,9 @@
   "@SIDE_PANEL__REVIEW_ASK_REVIEW": {
     "message": "Andika ukaguzi"
   },
+  "@SIDE_PANEL__REVIEW_ASK_LATER": {
+    "message": "Nikumbushe baadaye"
+  },
   "@SIDE_PANEL__REVIEW_ASK_DECLINE": {
     "message": "Hapana asante"
   },

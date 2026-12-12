@@ -137,6 +137,9 @@
   "@SIDE_PANEL__REVIEW_ASK_REVIEW": {
     "message": "Напишете отзив"
   },
+  "@SIDE_PANEL__REVIEW_ASK_LATER": {
+    "message": "Напомни ми по-късно"
+  },
   "@SIDE_PANEL__REVIEW_ASK_DECLINE": {
     "message": "Не, благодаря"
   },

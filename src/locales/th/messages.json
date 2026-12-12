@@ -137,6 +137,9 @@
   "@SIDE_PANEL__REVIEW_ASK_REVIEW": {
     "message": "เขียนรีวิว"
   },
+  "@SIDE_PANEL__REVIEW_ASK_LATER": {
+    "message": "เตือนฉันทีหลังนะ"
+  },
   "@SIDE_PANEL__REVIEW_ASK_DECLINE": {
     "message": "ไม่เป็นไรขอบคุณ"
   },

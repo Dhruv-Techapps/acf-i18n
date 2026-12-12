@@ -137,6 +137,9 @@
   "@SIDE_PANEL__REVIEW_ASK_REVIEW": {
     "message": "리뷰를 작성해 주세요"
   },
+  "@SIDE_PANEL__REVIEW_ASK_LATER": {
+    "message": "나중에 다시 알려주세요"
+  },
   "@SIDE_PANEL__REVIEW_ASK_DECLINE": {
     "message": "괜찮습니다"
   },

@@ -103,7 +103,8 @@
     "@SIDE_PANEL__REVIEW_ASK_REVIEW.message": "Write a review",
     "@SIDE_PANEL__REVIEW_ASK_DECLINE.message": "No thanks",
     "@SIDE_PANEL__REVIEW_ASK_PROBLEM.message": "Something not working?",
-    "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK.message": "Tell us on Discord"
+    "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK.message": "Tell us on Discord",
+    "@SIDE_PANEL__REVIEW_ASK_LATER.message": "Remind me later"
   },
   "zh-tw": {
     "EXT_NAME.message": "Auto Clicker - AutoFill",
@@ -208,7 +209,8 @@
     "@SIDE_PANEL__REVIEW_ASK_REVIEW.message": "Write a review",
     "@SIDE_PANEL__REVIEW_ASK_DECLINE.message": "No thanks",
     "@SIDE_PANEL__REVIEW_ASK_PROBLEM.message": "Something not working?",
-    "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK.message": "Tell us on Discord"
+    "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK.message": "Tell us on Discord",
+    "@SIDE_PANEL__REVIEW_ASK_LATER.message": "Remind me later"
   },
   "fr": {
     "EXT_NAME.message": "Auto Clicker - AutoFill",
@@ -313,7 +315,8 @@
     "@SIDE_PANEL__REVIEW_ASK_REVIEW.message": "Write a review",
     "@SIDE_PANEL__REVIEW_ASK_DECLINE.message": "No thanks",
     "@SIDE_PANEL__REVIEW_ASK_PROBLEM.message": "Something not working?",
-    "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK.message": "Tell us on Discord"
+    "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK.message": "Tell us on Discord",
+    "@SIDE_PANEL__REVIEW_ASK_LATER.message": "Remind me later"
   },
   "ko": {
     "EXT_NAME.message": "Auto Clicker - AutoFill",
@@ -418,7 +421,8 @@
     "@SIDE_PANEL__REVIEW_ASK_REVIEW.message": "Write a review",
     "@SIDE_PANEL__REVIEW_ASK_DECLINE.message": "No thanks",
     "@SIDE_PANEL__REVIEW_ASK_PROBLEM.message": "Something not working?",
-    "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK.message": "Tell us on Discord"
+    "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK.message": "Tell us on Discord",
+    "@SIDE_PANEL__REVIEW_ASK_LATER.message": "Remind me later"
   },
   "sv": {
     "EXT_NAME.message": "Auto Clicker - AutoFill",
@@ -523,7 +527,8 @@
     "@SIDE_PANEL__REVIEW_ASK_REVIEW.message": "Write a review",
     "@SIDE_PANEL__REVIEW_ASK_DECLINE.message": "No thanks",
     "@SIDE_PANEL__REVIEW_ASK_PROBLEM.message": "Something not working?",
-    "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK.message": "Tell us on Discord"
+    "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK.message": "Tell us on Discord",
+    "@SIDE_PANEL__REVIEW_ASK_LATER.message": "Remind me later"
   },
   "pt": {
     "EXT_NAME.message": "Auto Clicker - AutoFill",
@@ -628,7 +633,8 @@
     "@SIDE_PANEL__REVIEW_ASK_REVIEW.message": "Write a review",
     "@SIDE_PANEL__REVIEW_ASK_DECLINE.message": "No thanks",
     "@SIDE_PANEL__REVIEW_ASK_PROBLEM.message": "Something not working?",
-    "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK.message": "Tell us on Discord"
+    "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK.message": "Tell us on Discord",
+    "@SIDE_PANEL__REVIEW_ASK_LATER.message": "Remind me later"
   },
   "ja": {
     "EXT_NAME.message": "Auto Clicker - AutoFill",
@@ -733,7 +739,8 @@
     "@SIDE_PANEL__REVIEW_ASK_REVIEW.message": "Write a review",
     "@SIDE_PANEL__REVIEW_ASK_DECLINE.message": "No thanks",
     "@SIDE_PANEL__REVIEW_ASK_PROBLEM.message": "Something not working?",
-    "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK.message": "Tell us on Discord"
+    "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK.message": "Tell us on Discord",
+    "@SIDE_PANEL__REVIEW_ASK_LATER.message": "Remind me later"
   },
   "nl": {
     "EXT_NAME.message": "Auto Clicker - AutoFill",
@@ -838,7 +845,8 @@
     "@SIDE_PANEL__REVIEW_ASK_REVIEW.message": "Write a review",
     "@SIDE_PANEL__REVIEW_ASK_DECLINE.message": "No thanks",
     "@SIDE_PANEL__REVIEW_ASK_PROBLEM.message": "Something not working?",
-    "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK.message": "Tell us on Discord"
+    "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK.message": "Tell us on Discord",
+    "@SIDE_PANEL__REVIEW_ASK_LATER.message": "Remind me later"
   },
   "de": {
     "EXT_NAME.message": "Auto Clicker - AutoFill",
@@ -943,7 +951,8 @@
     "@SIDE_PANEL__REVIEW_ASK_REVIEW.message": "Write a review",
     "@SIDE_PANEL__REVIEW_ASK_DECLINE.message": "No thanks",
     "@SIDE_PANEL__REVIEW_ASK_PROBLEM.message": "Something not working?",
-    "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK.message": "Tell us on Discord"
+    "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK.message": "Tell us on Discord",
+    "@SIDE_PANEL__REVIEW_ASK_LATER.message": "Remind me later"
   },
   "es": {
     "EXT_NAME.message": "Auto Clicker - AutoFill",
@@ -1048,7 +1057,8 @@
     "@SIDE_PANEL__REVIEW_ASK_REVIEW.message": "Write a review",
     "@SIDE_PANEL__REVIEW_ASK_DECLINE.message": "No thanks",
     "@SIDE_PANEL__REVIEW_ASK_PROBLEM.message": "Something not working?",
-    "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK.message": "Tell us on Discord"
+    "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK.message": "Tell us on Discord",
+    "@SIDE_PANEL__REVIEW_ASK_LATER.message": "Remind me later"
   },
   "vi": {
     "EXT_NAME.message": "Auto Clicker - AutoFill",
@@ -1153,7 +1163,8 @@
     "@SIDE_PANEL__REVIEW_ASK_REVIEW.message": "Write a review",
     "@SIDE_PANEL__REVIEW_ASK_DECLINE.message": "No thanks",
     "@SIDE_PANEL__REVIEW_ASK_PROBLEM.message": "Something not working?",
-    "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK.message": "Tell us on Discord"
+    "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK.message": "Tell us on Discord",
+    "@SIDE_PANEL__REVIEW_ASK_LATER.message": "Remind me later"
   },
   "fi": {
     "EXT_NAME.message": "Auto Clicker - AutoFill",
@@ -1258,7 +1269,8 @@
     "@SIDE_PANEL__REVIEW_ASK_REVIEW.message": "Write a review",
     "@SIDE_PANEL__REVIEW_ASK_DECLINE.message": "No thanks",
     "@SIDE_PANEL__REVIEW_ASK_PROBLEM.message": "Something not working?",
-    "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK.message": "Tell us on Discord"
+    "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK.message": "Tell us on Discord",
+    "@SIDE_PANEL__REVIEW_ASK_LATER.message": "Remind me later"
   },
   "ar": {
     "EXT_NAME.message": "Auto Clicker - AutoFill",
@@ -1363,7 +1375,8 @@
     "@SIDE_PANEL__REVIEW_ASK_REVIEW.message": "Write a review",
     "@SIDE_PANEL__REVIEW_ASK_DECLINE.message": "No thanks",
     "@SIDE_PANEL__REVIEW_ASK_PROBLEM.message": "Something not working?",
-    "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK.message": "Tell us on Discord"
+    "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK.message": "Tell us on Discord",
+    "@SIDE_PANEL__REVIEW_ASK_LATER.message": "Remind me later"
   },
   "it": {
     "EXT_NAME.message": "Auto Clicker - AutoFill",
@@ -1468,7 +1481,8 @@
     "@SIDE_PANEL__REVIEW_ASK_REVIEW.message": "Write a review",
     "@SIDE_PANEL__REVIEW_ASK_DECLINE.message": "No thanks",
     "@SIDE_PANEL__REVIEW_ASK_PROBLEM.message": "Something not working?",
-    "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK.message": "Tell us on Discord"
+    "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK.message": "Tell us on Discord",
+    "@SIDE_PANEL__REVIEW_ASK_LATER.message": "Remind me later"
   },
   "ru": {
     "EXT_NAME.message": "Auto Clicker - AutoFill",
@@ -1573,7 +1587,8 @@
     "@SIDE_PANEL__REVIEW_ASK_REVIEW.message": "Write a review",
     "@SIDE_PANEL__REVIEW_ASK_DECLINE.message": "No thanks",
     "@SIDE_PANEL__REVIEW_ASK_PROBLEM.message": "Something not working?",
-    "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK.message": "Tell us on Discord"
+    "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK.message": "Tell us on Discord",
+    "@SIDE_PANEL__REVIEW_ASK_LATER.message": "Remind me later"
   },
   "id": {
     "EXT_NAME.message": "Auto Clicker - AutoFill",
@@ -1678,7 +1693,8 @@
     "@SIDE_PANEL__REVIEW_ASK_REVIEW.message": "Write a review",
     "@SIDE_PANEL__REVIEW_ASK_DECLINE.message": "No thanks",
     "@SIDE_PANEL__REVIEW_ASK_PROBLEM.message": "Something not working?",
-    "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK.message": "Tell us on Discord"
+    "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK.message": "Tell us on Discord",
+    "@SIDE_PANEL__REVIEW_ASK_LATER.message": "Remind me later"
   },
   "hi": {
     "EXT_NAME.message": "Auto Clicker - AutoFill",
@@ -1783,7 +1799,8 @@
     "@SIDE_PANEL__REVIEW_ASK_REVIEW.message": "Write a review",
     "@SIDE_PANEL__REVIEW_ASK_DECLINE.message": "No thanks",
     "@SIDE_PANEL__REVIEW_ASK_PROBLEM.message": "Something not working?",
-    "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK.message": "Tell us on Discord"
+    "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK.message": "Tell us on Discord",
+    "@SIDE_PANEL__REVIEW_ASK_LATER.message": "Remind me later"
   },
   "bg": {
     "EXT_NAME.message": "Auto Clicker - AutoFill",
@@ -1888,7 +1905,8 @@
     "@SIDE_PANEL__REVIEW_ASK_REVIEW.message": "Write a review",
     "@SIDE_PANEL__REVIEW_ASK_DECLINE.message": "No thanks",
     "@SIDE_PANEL__REVIEW_ASK_PROBLEM.message": "Something not working?",
-    "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK.message": "Tell us on Discord"
+    "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK.message": "Tell us on Discord",
+    "@SIDE_PANEL__REVIEW_ASK_LATER.message": "Remind me later"
   },
   "pl": {
     "EXT_NAME.message": "Auto Clicker - AutoFill",
@@ -1993,7 +2011,8 @@
     "@SIDE_PANEL__REVIEW_ASK_REVIEW.message": "Write a review",
     "@SIDE_PANEL__REVIEW_ASK_DECLINE.message": "No thanks",
     "@SIDE_PANEL__REVIEW_ASK_PROBLEM.message": "Something not working?",
-    "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK.message": "Tell us on Discord"
+    "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK.message": "Tell us on Discord",
+    "@SIDE_PANEL__REVIEW_ASK_LATER.message": "Remind me later"
   },
   "th": {
     "EXT_NAME.message": "Auto Clicker - AutoFill",
@@ -2098,7 +2117,8 @@
     "@SIDE_PANEL__REVIEW_ASK_REVIEW.message": "Write a review",
     "@SIDE_PANEL__REVIEW_ASK_DECLINE.message": "No thanks",
     "@SIDE_PANEL__REVIEW_ASK_PROBLEM.message": "Something not working?",
-    "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK.message": "Tell us on Discord"
+    "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK.message": "Tell us on Discord",
+    "@SIDE_PANEL__REVIEW_ASK_LATER.message": "Remind me later"
   },
   "sw": {
     "EXT_NAME.message": "Auto Clicker - AutoFill",
@@ -2203,7 +2223,8 @@
     "@SIDE_PANEL__REVIEW_ASK_REVIEW.message": "Write a review",
     "@SIDE_PANEL__REVIEW_ASK_DECLINE.message": "No thanks",
     "@SIDE_PANEL__REVIEW_ASK_PROBLEM.message": "Something not working?",
-    "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK.message": "Tell us on Discord"
+    "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK.message": "Tell us on Discord",
+    "@SIDE_PANEL__REVIEW_ASK_LATER.message": "Remind me later"
   },
   "fil": {
     "EXT_NAME.message": "Auto Clicker - AutoFill",
@@ -2308,6 +2329,7 @@
     "@SIDE_PANEL__REVIEW_ASK_REVIEW.message": "Write a review",
     "@SIDE_PANEL__REVIEW_ASK_DECLINE.message": "No thanks",
     "@SIDE_PANEL__REVIEW_ASK_PROBLEM.message": "Something not working?",
-    "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK.message": "Tell us on Discord"
+    "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK.message": "Tell us on Discord",
+    "@SIDE_PANEL__REVIEW_ASK_LATER.message": "Remind me later"
   }
 }

@@ -137,6 +137,9 @@
   "@SIDE_PANEL__REVIEW_ASK_REVIEW": {
     "message": "اكتب مراجعة"
   },
+  "@SIDE_PANEL__REVIEW_ASK_LATER": {
+    "message": "ذكرني لاحقاً"
+  },
   "@SIDE_PANEL__REVIEW_ASK_DECLINE": {
     "message": "ًلا شكرا"
   },

@@ -137,6 +137,9 @@
   "@SIDE_PANEL__REVIEW_ASK_REVIEW": {
     "message": "Skriv en recension"
   },
+  "@SIDE_PANEL__REVIEW_ASK_LATER": {
+    "message": "Påminn mig senare"
+  },
   "@SIDE_PANEL__REVIEW_ASK_DECLINE": {
     "message": "Nej tack"
   },

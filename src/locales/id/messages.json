@@ -137,6 +137,9 @@
   "@SIDE_PANEL__REVIEW_ASK_REVIEW": {
     "message": "Tulis ulasan"
   },
+  "@SIDE_PANEL__REVIEW_ASK_LATER": {
+    "message": "Ingatkan saya nanti"
+  },
   "@SIDE_PANEL__REVIEW_ASK_DECLINE": {
     "message": "Tidak, terima kasih"
   },

@@ -137,6 +137,9 @@
   "@SIDE_PANEL__REVIEW_ASK_REVIEW": {
     "message": "レビューを書く"
   },
+  "@SIDE_PANEL__REVIEW_ASK_LATER": {
+    "message": "後で思い出させて"
+  },
   "@SIDE_PANEL__REVIEW_ASK_DECLINE": {
     "message": "結構です"
   },

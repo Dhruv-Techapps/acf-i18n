@@ -137,6 +137,9 @@
   "@SIDE_PANEL__REVIEW_ASK_REVIEW": {
     "message": "एक समीक्षा लिखे"
   },
+  "@SIDE_PANEL__REVIEW_ASK_LATER": {
+    "message": "मुझे बाद में याद दिला देना।"
+  },
   "@SIDE_PANEL__REVIEW_ASK_DECLINE": {
     "message": "जी नहीं, धन्यवाद"
   },

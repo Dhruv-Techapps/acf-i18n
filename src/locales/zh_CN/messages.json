@@ -137,6 +137,9 @@
   "@SIDE_PANEL__REVIEW_ASK_REVIEW": {
     "message": "写评论"
   },
+  "@SIDE_PANEL__REVIEW_ASK_LATER": {
+    "message": "稍后提醒我"
+  },
   "@SIDE_PANEL__REVIEW_ASK_DECLINE": {
     "message": "不，谢谢"
   },

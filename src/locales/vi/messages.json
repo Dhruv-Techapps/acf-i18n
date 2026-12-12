@@ -137,6 +137,9 @@
   "@SIDE_PANEL__REVIEW_ASK_REVIEW": {
     "message": "Viết đánh giá"
   },
+  "@SIDE_PANEL__REVIEW_ASK_LATER": {
+    "message": "Nhắc tôi sau nhé."
+  },
   "@SIDE_PANEL__REVIEW_ASK_DECLINE": {
     "message": "Không, cảm ơn"
   },
