@@ -131,6 +131,21 @@
   "@SIDE_PANEL__RECORDING_UNSUPPORTED": {
     "message": "La registrazione non è disponibile su questa pagina."
   },
+  "@SIDE_PANEL__REVIEW_ASK_MESSAGE": {
+    "message": "Auto Clicker ti ha fatto risparmiare tempo? Una breve recensione sul Chrome Web Store aiuta gli altri utenti a trovarlo."
+  },
+  "@SIDE_PANEL__REVIEW_ASK_REVIEW": {
+    "message": "Scrivi una recensione"
+  },
+  "@SIDE_PANEL__REVIEW_ASK_DECLINE": {
+    "message": "No grazie"
+  },
+  "@SIDE_PANEL__REVIEW_ASK_PROBLEM": {
+    "message": "Qualcosa non funziona?"
+  },
+  "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK": {
+    "message": "Raccontacelo su Discord"
+  },
   "@CONTEXT_MENU__CONFIG_PAGE": {
     "message": "↗ Apri la pagina di configurazione"
   },

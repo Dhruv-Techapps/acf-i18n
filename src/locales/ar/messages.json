@@ -131,6 +131,21 @@
   "@SIDE_PANEL__RECORDING_UNSUPPORTED": {
     "message": "التسجيل غير متاح في هذه الصفحة."
   },
+  "@SIDE_PANEL__REVIEW_ASK_MESSAGE": {
+    "message": "هل وفر لك برنامج النقر التلقائي بعض الوقت؟ تساعدك مراجعة قصيرة على متجر Chrome الإلكتروني في العثور عليه."
+  },
+  "@SIDE_PANEL__REVIEW_ASK_REVIEW": {
+    "message": "اكتب مراجعة"
+  },
+  "@SIDE_PANEL__REVIEW_ASK_DECLINE": {
+    "message": "ًلا شكرا"
+  },
+  "@SIDE_PANEL__REVIEW_ASK_PROBLEM": {
+    "message": "هل هناك مشكلة ما؟"
+  },
+  "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK": {
+    "message": "أخبرنا على ديسكورد"
+  },
   "@CONTEXT_MENU__CONFIG_PAGE": {
     "message": "↗ فتح صفحة الإعدادات"
   },

@@ -131,6 +131,21 @@
   "@SIDE_PANEL__RECORDING_UNSUPPORTED": {
     "message": "Op deze pagina is geen opname beschikbaar."
   },
+  "@SIDE_PANEL__REVIEW_ASK_MESSAGE": {
+    "message": "Heeft AutoClicker je tijd bespaard? Een korte recensie in de Chrome Web Store helpt anderen het te vinden."
+  },
+  "@SIDE_PANEL__REVIEW_ASK_REVIEW": {
+    "message": "Schrijf een recensie"
+  },
+  "@SIDE_PANEL__REVIEW_ASK_DECLINE": {
+    "message": "Nee, bedankt."
+  },
+  "@SIDE_PANEL__REVIEW_ASK_PROBLEM": {
+    "message": "Werkt er iets niet?"
+  },
+  "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK": {
+    "message": "Laat het ons weten op Discord"
+  },
   "@CONTEXT_MENU__CONFIG_PAGE": {
     "message": "↗ Configuratiepagina openen"
   },

@@ -131,6 +131,21 @@
   "@SIDE_PANEL__RECORDING_UNSUPPORTED": {
     "message": "このページでは録音はご利用いただけません。"
   },
+  "@SIDE_PANEL__REVIEW_ASK_MESSAGE": {
+    "message": "Auto Clickerはあなたの時間を節約してくれましたか？Chromeウェブストアに簡単なレビューを投稿していただくと、他のユーザーがAuto Clickerを見つけるのに役立ちます。"
+  },
+  "@SIDE_PANEL__REVIEW_ASK_REVIEW": {
+    "message": "レビューを書く"
+  },
+  "@SIDE_PANEL__REVIEW_ASK_DECLINE": {
+    "message": "結構です"
+  },
+  "@SIDE_PANEL__REVIEW_ASK_PROBLEM": {
+    "message": "何か問題が発生していますか？"
+  },
+  "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK": {
+    "message": "Discordで教えてください"
+  },
   "@CONTEXT_MENU__CONFIG_PAGE": {
     "message": "↗ 設定ページを開く"
   },

@@ -98,7 +98,12 @@
     "@CONTEXT_MENU__RECORDING.message": "☉ Recording",
     "@SIDE_PANEL__CONTINUE_RECORDING.message": "Continue Recording",
     "@SIDE_PANEL__REMOVE_STEP.message": "Remove step",
-    "@SIDE_PANEL__RECORDING_UNSUPPORTED.message": "Recording isn't available on this page."
+    "@SIDE_PANEL__RECORDING_UNSUPPORTED.message": "Recording isn't available on this page.",
+    "@SIDE_PANEL__REVIEW_ASK_MESSAGE.message": "Has Auto Clicker saved you some time? A short review on the Chrome Web Store helps other people find it.",
+    "@SIDE_PANEL__REVIEW_ASK_REVIEW.message": "Write a review",
+    "@SIDE_PANEL__REVIEW_ASK_DECLINE.message": "No thanks",
+    "@SIDE_PANEL__REVIEW_ASK_PROBLEM.message": "Something not working?",
+    "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK.message": "Tell us on Discord"
   },
   "zh-tw": {
     "EXT_NAME.message": "Auto Clicker - AutoFill",
@@ -198,7 +203,12 @@
     "@CONTEXT_MENU__RECORDING.message": "☉ Recording",
     "@SIDE_PANEL__CONTINUE_RECORDING.message": "Continue Recording",
     "@SIDE_PANEL__REMOVE_STEP.message": "Remove step",
-    "@SIDE_PANEL__RECORDING_UNSUPPORTED.message": "Recording isn't available on this page."
+    "@SIDE_PANEL__RECORDING_UNSUPPORTED.message": "Recording isn't available on this page.",
+    "@SIDE_PANEL__REVIEW_ASK_MESSAGE.message": "Has Auto Clicker saved you some time? A short review on the Chrome Web Store helps other people find it.",
+    "@SIDE_PANEL__REVIEW_ASK_REVIEW.message": "Write a review",
+    "@SIDE_PANEL__REVIEW_ASK_DECLINE.message": "No thanks",
+    "@SIDE_PANEL__REVIEW_ASK_PROBLEM.message": "Something not working?",
+    "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK.message": "Tell us on Discord"
   },
   "fr": {
     "EXT_NAME.message": "Auto Clicker - AutoFill",
@@ -298,7 +308,12 @@
     "@CONTEXT_MENU__RECORDING.message": "☉ Recording",
     "@SIDE_PANEL__CONTINUE_RECORDING.message": "Continue Recording",
     "@SIDE_PANEL__REMOVE_STEP.message": "Remove step",
-    "@SIDE_PANEL__RECORDING_UNSUPPORTED.message": "Recording isn't available on this page."
+    "@SIDE_PANEL__RECORDING_UNSUPPORTED.message": "Recording isn't available on this page.",
+    "@SIDE_PANEL__REVIEW_ASK_MESSAGE.message": "Has Auto Clicker saved you some time? A short review on the Chrome Web Store helps other people find it.",
+    "@SIDE_PANEL__REVIEW_ASK_REVIEW.message": "Write a review",
+    "@SIDE_PANEL__REVIEW_ASK_DECLINE.message": "No thanks",
+    "@SIDE_PANEL__REVIEW_ASK_PROBLEM.message": "Something not working?",
+    "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK.message": "Tell us on Discord"
   },
   "ko": {
     "EXT_NAME.message": "Auto Clicker - AutoFill",
@@ -398,7 +413,12 @@
     "@CONTEXT_MENU__RECORDING.message": "☉ Recording",
     "@SIDE_PANEL__CONTINUE_RECORDING.message": "Continue Recording",
     "@SIDE_PANEL__REMOVE_STEP.message": "Remove step",
-    "@SIDE_PANEL__RECORDING_UNSUPPORTED.message": "Recording isn't available on this page."
+    "@SIDE_PANEL__RECORDING_UNSUPPORTED.message": "Recording isn't available on this page.",
+    "@SIDE_PANEL__REVIEW_ASK_MESSAGE.message": "Has Auto Clicker saved you some time? A short review on the Chrome Web Store helps other people find it.",
+    "@SIDE_PANEL__REVIEW_ASK_REVIEW.message": "Write a review",
+    "@SIDE_PANEL__REVIEW_ASK_DECLINE.message": "No thanks",
+    "@SIDE_PANEL__REVIEW_ASK_PROBLEM.message": "Something not working?",
+    "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK.message": "Tell us on Discord"
   },
   "sv": {
     "EXT_NAME.message": "Auto Clicker - AutoFill",
@@ -498,7 +518,12 @@
     "@CONTEXT_MENU__RECORDING.message": "☉ Recording",
     "@SIDE_PANEL__CONTINUE_RECORDING.message": "Continue Recording",
     "@SIDE_PANEL__REMOVE_STEP.message": "Remove step",
-    "@SIDE_PANEL__RECORDING_UNSUPPORTED.message": "Recording isn't available on this page."
+    "@SIDE_PANEL__RECORDING_UNSUPPORTED.message": "Recording isn't available on this page.",
+    "@SIDE_PANEL__REVIEW_ASK_MESSAGE.message": "Has Auto Clicker saved you some time? A short review on the Chrome Web Store helps other people find it.",
+    "@SIDE_PANEL__REVIEW_ASK_REVIEW.message": "Write a review",
+    "@SIDE_PANEL__REVIEW_ASK_DECLINE.message": "No thanks",
+    "@SIDE_PANEL__REVIEW_ASK_PROBLEM.message": "Something not working?",
+    "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK.message": "Tell us on Discord"
   },
   "pt": {
     "EXT_NAME.message": "Auto Clicker - AutoFill",
@@ -598,7 +623,12 @@
     "@CONTEXT_MENU__RECORDING.message": "☉ Recording",
     "@SIDE_PANEL__CONTINUE_RECORDING.message": "Continue Recording",
     "@SIDE_PANEL__REMOVE_STEP.message": "Remove step",
-    "@SIDE_PANEL__RECORDING_UNSUPPORTED.message": "Recording isn't available on this page."
+    "@SIDE_PANEL__RECORDING_UNSUPPORTED.message": "Recording isn't available on this page.",
+    "@SIDE_PANEL__REVIEW_ASK_MESSAGE.message": "Has Auto Clicker saved you some time? A short review on the Chrome Web Store helps other people find it.",
+    "@SIDE_PANEL__REVIEW_ASK_REVIEW.message": "Write a review",
+    "@SIDE_PANEL__REVIEW_ASK_DECLINE.message": "No thanks",
+    "@SIDE_PANEL__REVIEW_ASK_PROBLEM.message": "Something not working?",
+    "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK.message": "Tell us on Discord"
   },
   "ja": {
     "EXT_NAME.message": "Auto Clicker - AutoFill",
@@ -698,7 +728,12 @@
     "@CONTEXT_MENU__RECORDING.message": "☉ Recording",
     "@SIDE_PANEL__CONTINUE_RECORDING.message": "Continue Recording",
     "@SIDE_PANEL__REMOVE_STEP.message": "Remove step",
-    "@SIDE_PANEL__RECORDING_UNSUPPORTED.message": "Recording isn't available on this page."
+    "@SIDE_PANEL__RECORDING_UNSUPPORTED.message": "Recording isn't available on this page.",
+    "@SIDE_PANEL__REVIEW_ASK_MESSAGE.message": "Has Auto Clicker saved you some time? A short review on the Chrome Web Store helps other people find it.",
+    "@SIDE_PANEL__REVIEW_ASK_REVIEW.message": "Write a review",
+    "@SIDE_PANEL__REVIEW_ASK_DECLINE.message": "No thanks",
+    "@SIDE_PANEL__REVIEW_ASK_PROBLEM.message": "Something not working?",
+    "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK.message": "Tell us on Discord"
   },
   "nl": {
     "EXT_NAME.message": "Auto Clicker - AutoFill",
@@ -798,7 +833,12 @@
     "@CONTEXT_MENU__RECORDING.message": "☉ Recording",
     "@SIDE_PANEL__CONTINUE_RECORDING.message": "Continue Recording",
     "@SIDE_PANEL__REMOVE_STEP.message": "Remove step",
-    "@SIDE_PANEL__RECORDING_UNSUPPORTED.message": "Recording isn't available on this page."
+    "@SIDE_PANEL__RECORDING_UNSUPPORTED.message": "Recording isn't available on this page.",
+    "@SIDE_PANEL__REVIEW_ASK_MESSAGE.message": "Has Auto Clicker saved you some time? A short review on the Chrome Web Store helps other people find it.",
+    "@SIDE_PANEL__REVIEW_ASK_REVIEW.message": "Write a review",
+    "@SIDE_PANEL__REVIEW_ASK_DECLINE.message": "No thanks",
+    "@SIDE_PANEL__REVIEW_ASK_PROBLEM.message": "Something not working?",
+    "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK.message": "Tell us on Discord"
   },
   "de": {
     "EXT_NAME.message": "Auto Clicker - AutoFill",
@@ -898,7 +938,12 @@
     "@CONTEXT_MENU__RECORDING.message": "☉ Recording",
     "@SIDE_PANEL__CONTINUE_RECORDING.message": "Continue Recording",
     "@SIDE_PANEL__REMOVE_STEP.message": "Remove step",
-    "@SIDE_PANEL__RECORDING_UNSUPPORTED.message": "Recording isn't available on this page."
+    "@SIDE_PANEL__RECORDING_UNSUPPORTED.message": "Recording isn't available on this page.",
+    "@SIDE_PANEL__REVIEW_ASK_MESSAGE.message": "Has Auto Clicker saved you some time? A short review on the Chrome Web Store helps other people find it.",
+    "@SIDE_PANEL__REVIEW_ASK_REVIEW.message": "Write a review",
+    "@SIDE_PANEL__REVIEW_ASK_DECLINE.message": "No thanks",
+    "@SIDE_PANEL__REVIEW_ASK_PROBLEM.message": "Something not working?",
+    "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK.message": "Tell us on Discord"
   },
   "es": {
     "EXT_NAME.message": "Auto Clicker - AutoFill",
@@ -998,7 +1043,12 @@
     "@CONTEXT_MENU__RECORDING.message": "☉ Recording",
     "@SIDE_PANEL__CONTINUE_RECORDING.message": "Continue Recording",
     "@SIDE_PANEL__REMOVE_STEP.message": "Remove step",
-    "@SIDE_PANEL__RECORDING_UNSUPPORTED.message": "Recording isn't available on this page."
+    "@SIDE_PANEL__RECORDING_UNSUPPORTED.message": "Recording isn't available on this page.",
+    "@SIDE_PANEL__REVIEW_ASK_MESSAGE.message": "Has Auto Clicker saved you some time? A short review on the Chrome Web Store helps other people find it.",
+    "@SIDE_PANEL__REVIEW_ASK_REVIEW.message": "Write a review",
+    "@SIDE_PANEL__REVIEW_ASK_DECLINE.message": "No thanks",
+    "@SIDE_PANEL__REVIEW_ASK_PROBLEM.message": "Something not working?",
+    "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK.message": "Tell us on Discord"
   },
   "vi": {
     "EXT_NAME.message": "Auto Clicker - AutoFill",
@@ -1098,7 +1148,12 @@
     "@CONTEXT_MENU__RECORDING.message": "☉ Recording",
     "@SIDE_PANEL__CONTINUE_RECORDING.message": "Continue Recording",
     "@SIDE_PANEL__REMOVE_STEP.message": "Remove step",
-    "@SIDE_PANEL__RECORDING_UNSUPPORTED.message": "Recording isn't available on this page."
+    "@SIDE_PANEL__RECORDING_UNSUPPORTED.message": "Recording isn't available on this page.",
+    "@SIDE_PANEL__REVIEW_ASK_MESSAGE.message": "Has Auto Clicker saved you some time? A short review on the Chrome Web Store helps other people find it.",
+    "@SIDE_PANEL__REVIEW_ASK_REVIEW.message": "Write a review",
+    "@SIDE_PANEL__REVIEW_ASK_DECLINE.message": "No thanks",
+    "@SIDE_PANEL__REVIEW_ASK_PROBLEM.message": "Something not working?",
+    "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK.message": "Tell us on Discord"
   },
   "fi": {
     "EXT_NAME.message": "Auto Clicker - AutoFill",
@@ -1198,7 +1253,12 @@
     "@CONTEXT_MENU__RECORDING.message": "☉ Recording",
     "@SIDE_PANEL__CONTINUE_RECORDING.message": "Continue Recording",
     "@SIDE_PANEL__REMOVE_STEP.message": "Remove step",
-    "@SIDE_PANEL__RECORDING_UNSUPPORTED.message": "Recording isn't available on this page."
+    "@SIDE_PANEL__RECORDING_UNSUPPORTED.message": "Recording isn't available on this page.",
+    "@SIDE_PANEL__REVIEW_ASK_MESSAGE.message": "Has Auto Clicker saved you some time? A short review on the Chrome Web Store helps other people find it.",
+    "@SIDE_PANEL__REVIEW_ASK_REVIEW.message": "Write a review",
+    "@SIDE_PANEL__REVIEW_ASK_DECLINE.message": "No thanks",
+    "@SIDE_PANEL__REVIEW_ASK_PROBLEM.message": "Something not working?",
+    "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK.message": "Tell us on Discord"
   },
   "ar": {
     "EXT_NAME.message": "Auto Clicker - AutoFill",
@@ -1298,7 +1358,12 @@
     "@CONTEXT_MENU__RECORDING.message": "☉ Recording",
     "@SIDE_PANEL__CONTINUE_RECORDING.message": "Continue Recording",
     "@SIDE_PANEL__REMOVE_STEP.message": "Remove step",
-    "@SIDE_PANEL__RECORDING_UNSUPPORTED.message": "Recording isn't available on this page."
+    "@SIDE_PANEL__RECORDING_UNSUPPORTED.message": "Recording isn't available on this page.",
+    "@SIDE_PANEL__REVIEW_ASK_MESSAGE.message": "Has Auto Clicker saved you some time? A short review on the Chrome Web Store helps other people find it.",
+    "@SIDE_PANEL__REVIEW_ASK_REVIEW.message": "Write a review",
+    "@SIDE_PANEL__REVIEW_ASK_DECLINE.message": "No thanks",
+    "@SIDE_PANEL__REVIEW_ASK_PROBLEM.message": "Something not working?",
+    "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK.message": "Tell us on Discord"
   },
   "it": {
     "EXT_NAME.message": "Auto Clicker - AutoFill",
@@ -1398,7 +1463,12 @@
     "@CONTEXT_MENU__RECORDING.message": "☉ Recording",
     "@SIDE_PANEL__CONTINUE_RECORDING.message": "Continue Recording",
     "@SIDE_PANEL__REMOVE_STEP.message": "Remove step",
-    "@SIDE_PANEL__RECORDING_UNSUPPORTED.message": "Recording isn't available on this page."
+    "@SIDE_PANEL__RECORDING_UNSUPPORTED.message": "Recording isn't available on this page.",
+    "@SIDE_PANEL__REVIEW_ASK_MESSAGE.message": "Has Auto Clicker saved you some time? A short review on the Chrome Web Store helps other people find it.",
+    "@SIDE_PANEL__REVIEW_ASK_REVIEW.message": "Write a review",
+    "@SIDE_PANEL__REVIEW_ASK_DECLINE.message": "No thanks",
+    "@SIDE_PANEL__REVIEW_ASK_PROBLEM.message": "Something not working?",
+    "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK.message": "Tell us on Discord"
   },
   "ru": {
     "EXT_NAME.message": "Auto Clicker - AutoFill",
@@ -1498,7 +1568,12 @@
     "@CONTEXT_MENU__RECORDING.message": "☉ Recording",
     "@SIDE_PANEL__CONTINUE_RECORDING.message": "Continue Recording",
     "@SIDE_PANEL__REMOVE_STEP.message": "Remove step",
-    "@SIDE_PANEL__RECORDING_UNSUPPORTED.message": "Recording isn't available on this page."
+    "@SIDE_PANEL__RECORDING_UNSUPPORTED.message": "Recording isn't available on this page.",
+    "@SIDE_PANEL__REVIEW_ASK_MESSAGE.message": "Has Auto Clicker saved you some time? A short review on the Chrome Web Store helps other people find it.",
+    "@SIDE_PANEL__REVIEW_ASK_REVIEW.message": "Write a review",
+    "@SIDE_PANEL__REVIEW_ASK_DECLINE.message": "No thanks",
+    "@SIDE_PANEL__REVIEW_ASK_PROBLEM.message": "Something not working?",
+    "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK.message": "Tell us on Discord"
   },
   "id": {
     "EXT_NAME.message": "Auto Clicker - AutoFill",
@@ -1598,7 +1673,12 @@
     "@CONTEXT_MENU__RECORDING.message": "☉ Recording",
     "@SIDE_PANEL__CONTINUE_RECORDING.message": "Continue Recording",
     "@SIDE_PANEL__REMOVE_STEP.message": "Remove step",
-    "@SIDE_PANEL__RECORDING_UNSUPPORTED.message": "Recording isn't available on this page."
+    "@SIDE_PANEL__RECORDING_UNSUPPORTED.message": "Recording isn't available on this page.",
+    "@SIDE_PANEL__REVIEW_ASK_MESSAGE.message": "Has Auto Clicker saved you some time? A short review on the Chrome Web Store helps other people find it.",
+    "@SIDE_PANEL__REVIEW_ASK_REVIEW.message": "Write a review",
+    "@SIDE_PANEL__REVIEW_ASK_DECLINE.message": "No thanks",
+    "@SIDE_PANEL__REVIEW_ASK_PROBLEM.message": "Something not working?",
+    "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK.message": "Tell us on Discord"
   },
   "hi": {
     "EXT_NAME.message": "Auto Clicker - AutoFill",
@@ -1698,7 +1778,12 @@
     "@CONTEXT_MENU__RECORDING.message": "☉ Recording",
     "@SIDE_PANEL__CONTINUE_RECORDING.message": "Continue Recording",
     "@SIDE_PANEL__REMOVE_STEP.message": "Remove step",
-    "@SIDE_PANEL__RECORDING_UNSUPPORTED.message": "Recording isn't available on this page."
+    "@SIDE_PANEL__RECORDING_UNSUPPORTED.message": "Recording isn't available on this page.",
+    "@SIDE_PANEL__REVIEW_ASK_MESSAGE.message": "Has Auto Clicker saved you some time? A short review on the Chrome Web Store helps other people find it.",
+    "@SIDE_PANEL__REVIEW_ASK_REVIEW.message": "Write a review",
+    "@SIDE_PANEL__REVIEW_ASK_DECLINE.message": "No thanks",
+    "@SIDE_PANEL__REVIEW_ASK_PROBLEM.message": "Something not working?",
+    "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK.message": "Tell us on Discord"
   },
   "bg": {
     "EXT_NAME.message": "Auto Clicker - AutoFill",
@@ -1798,7 +1883,12 @@
     "@CONTEXT_MENU__RECORDING.message": "☉ Recording",
     "@SIDE_PANEL__CONTINUE_RECORDING.message": "Continue Recording",
     "@SIDE_PANEL__REMOVE_STEP.message": "Remove step",
-    "@SIDE_PANEL__RECORDING_UNSUPPORTED.message": "Recording isn't available on this page."
+    "@SIDE_PANEL__RECORDING_UNSUPPORTED.message": "Recording isn't available on this page.",
+    "@SIDE_PANEL__REVIEW_ASK_MESSAGE.message": "Has Auto Clicker saved you some time? A short review on the Chrome Web Store helps other people find it.",
+    "@SIDE_PANEL__REVIEW_ASK_REVIEW.message": "Write a review",
+    "@SIDE_PANEL__REVIEW_ASK_DECLINE.message": "No thanks",
+    "@SIDE_PANEL__REVIEW_ASK_PROBLEM.message": "Something not working?",
+    "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK.message": "Tell us on Discord"
   },
   "pl": {
     "EXT_NAME.message": "Auto Clicker - AutoFill",
@@ -1898,7 +1988,12 @@
     "@CONTEXT_MENU__RECORDING.message": "☉ Recording",
     "@SIDE_PANEL__CONTINUE_RECORDING.message": "Continue Recording",
     "@SIDE_PANEL__REMOVE_STEP.message": "Remove step",
-    "@SIDE_PANEL__RECORDING_UNSUPPORTED.message": "Recording isn't available on this page."
+    "@SIDE_PANEL__RECORDING_UNSUPPORTED.message": "Recording isn't available on this page.",
+    "@SIDE_PANEL__REVIEW_ASK_MESSAGE.message": "Has Auto Clicker saved you some time? A short review on the Chrome Web Store helps other people find it.",
+    "@SIDE_PANEL__REVIEW_ASK_REVIEW.message": "Write a review",
+    "@SIDE_PANEL__REVIEW_ASK_DECLINE.message": "No thanks",
+    "@SIDE_PANEL__REVIEW_ASK_PROBLEM.message": "Something not working?",
+    "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK.message": "Tell us on Discord"
   },
   "th": {
     "EXT_NAME.message": "Auto Clicker - AutoFill",
@@ -1998,7 +2093,12 @@
     "@CONTEXT_MENU__RECORDING.message": "☉ Recording",
     "@SIDE_PANEL__CONTINUE_RECORDING.message": "Continue Recording",
     "@SIDE_PANEL__REMOVE_STEP.message": "Remove step",
-    "@SIDE_PANEL__RECORDING_UNSUPPORTED.message": "Recording isn't available on this page."
+    "@SIDE_PANEL__RECORDING_UNSUPPORTED.message": "Recording isn't available on this page.",
+    "@SIDE_PANEL__REVIEW_ASK_MESSAGE.message": "Has Auto Clicker saved you some time? A short review on the Chrome Web Store helps other people find it.",
+    "@SIDE_PANEL__REVIEW_ASK_REVIEW.message": "Write a review",
+    "@SIDE_PANEL__REVIEW_ASK_DECLINE.message": "No thanks",
+    "@SIDE_PANEL__REVIEW_ASK_PROBLEM.message": "Something not working?",
+    "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK.message": "Tell us on Discord"
   },
   "sw": {
     "EXT_NAME.message": "Auto Clicker - AutoFill",
@@ -2098,7 +2198,12 @@
     "@CONTEXT_MENU__RECORDING.message": "☉ Recording",
     "@SIDE_PANEL__CONTINUE_RECORDING.message": "Continue Recording",
     "@SIDE_PANEL__REMOVE_STEP.message": "Remove step",
-    "@SIDE_PANEL__RECORDING_UNSUPPORTED.message": "Recording isn't available on this page."
+    "@SIDE_PANEL__RECORDING_UNSUPPORTED.message": "Recording isn't available on this page.",
+    "@SIDE_PANEL__REVIEW_ASK_MESSAGE.message": "Has Auto Clicker saved you some time? A short review on the Chrome Web Store helps other people find it.",
+    "@SIDE_PANEL__REVIEW_ASK_REVIEW.message": "Write a review",
+    "@SIDE_PANEL__REVIEW_ASK_DECLINE.message": "No thanks",
+    "@SIDE_PANEL__REVIEW_ASK_PROBLEM.message": "Something not working?",
+    "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK.message": "Tell us on Discord"
   },
   "fil": {
     "EXT_NAME.message": "Auto Clicker - AutoFill",
@@ -2198,6 +2303,11 @@
     "@CONTEXT_MENU__RECORDING.message": "☉ Recording",
     "@SIDE_PANEL__CONTINUE_RECORDING.message": "Continue Recording",
     "@SIDE_PANEL__REMOVE_STEP.message": "Remove step",
-    "@SIDE_PANEL__RECORDING_UNSUPPORTED.message": "Recording isn't available on this page."
+    "@SIDE_PANEL__RECORDING_UNSUPPORTED.message": "Recording isn't available on this page.",
+    "@SIDE_PANEL__REVIEW_ASK_MESSAGE.message": "Has Auto Clicker saved you some time? A short review on the Chrome Web Store helps other people find it.",
+    "@SIDE_PANEL__REVIEW_ASK_REVIEW.message": "Write a review",
+    "@SIDE_PANEL__REVIEW_ASK_DECLINE.message": "No thanks",
+    "@SIDE_PANEL__REVIEW_ASK_PROBLEM.message": "Something not working?",
+    "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK.message": "Tell us on Discord"
   }
 }

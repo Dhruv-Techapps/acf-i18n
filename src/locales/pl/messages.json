@@ -131,6 +131,21 @@
   "@SIDE_PANEL__RECORDING_UNSUPPORTED": {
     "message": "Nagranie nie jest dostępne na tej stronie."
   },
+  "@SIDE_PANEL__REVIEW_ASK_MESSAGE": {
+    "message": "Czy Auto Clicker zaoszczędził Ci trochę czasu? Krótka recenzja w Chrome Web Store pomoże innym osobom go znaleźć."
+  },
+  "@SIDE_PANEL__REVIEW_ASK_REVIEW": {
+    "message": "Napisz recenzję"
+  },
+  "@SIDE_PANEL__REVIEW_ASK_DECLINE": {
+    "message": "Nie, dziękuję"
+  },
+  "@SIDE_PANEL__REVIEW_ASK_PROBLEM": {
+    "message": "Coś nie działa?"
+  },
+  "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK": {
+    "message": "Powiedz nam na Discordzie"
+  },
   "@CONTEXT_MENU__CONFIG_PAGE": {
     "message": "↗ Otwórz stronę konfiguracji"
   },

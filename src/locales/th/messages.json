@@ -131,6 +131,21 @@
   "@SIDE_PANEL__RECORDING_UNSUPPORTED": {
     "message": "ไม่สามารถบันทึกวิดีโอได้ในหน้านี้"
   },
+  "@SIDE_PANEL__REVIEW_ASK_MESSAGE": {
+    "message": "โปรแกรม Auto Clicker ช่วยประหยัดเวลาให้คุณได้บ้างหรือไม่? บทวิจารณ์สั้นๆบน Chrome Web Store จะช่วยให้คนอื่นๆค้นพบโปรแกรมนี้ได้ง่ายขึ้น"
+  },
+  "@SIDE_PANEL__REVIEW_ASK_REVIEW": {
+    "message": "เขียนรีวิว"
+  },
+  "@SIDE_PANEL__REVIEW_ASK_DECLINE": {
+    "message": "ไม่เป็นไรขอบคุณ"
+  },
+  "@SIDE_PANEL__REVIEW_ASK_PROBLEM": {
+    "message": "มีบางอย่างผิดปกติหรือเปล่า?"
+  },
+  "@SIDE_PANEL__REVIEW_ASK_PROBLEM_LINK": {
+    "message": "บอกเราได้ทาง Discord"
+  },
   "@CONTEXT_MENU__CONFIG_PAGE": {
     "message": "↗ เปิดหน้าการตั้งค่า"
   },
