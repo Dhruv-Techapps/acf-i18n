@@ -132,7 +132,7 @@
     "message": "التسجيل غير متاح في هذه الصفحة."
   },
   "@SIDE_PANEL__REVIEW_ASK_MESSAGE": {
-    "message": "هل وفر لك برنامج النقر التلقائي بعض الوقت؟ تساعدك مراجعة قصيرة على متجر Chrome الإلكتروني في العثور عليه."
+    "message": "هل وفر لك برنامج النقر التلقائي بعض الوقت؟ تساعد مراجعة قصيرة على متجر Chrome الإلكتروني الآخرين في العثور عليه."
   },
   "@SIDE_PANEL__REVIEW_ASK_REVIEW": {
     "message": "اكتب مراجعة"
@@ -141,7 +141,7 @@
     "message": "ذكرني لاحقاً"
   },
   "@SIDE_PANEL__REVIEW_ASK_DECLINE": {
-    "message": "ًلا شكرا"
+    "message": "لا شكرًا"
   },
   "@SIDE_PANEL__REVIEW_ASK_PROBLEM": {
     "message": "هل هناك مشكلة ما؟"
