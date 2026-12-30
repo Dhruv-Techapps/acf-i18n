@@ -326,13 +326,33 @@
       "note": "since these payments aren't processed through our automated checkout, we enable plans manually and it can take up to 72 hours. To avoid a gap in service, we recommend prepaying at least 3–6 months at a time.",
       "contactPrompt": "Have a different question, or just want to reach out?",
       "contactUs": "Contact Us"
+    },
+    "conflict": {
+      "planExists": "You already have an active plan on this account, so there is nothing to buy. Reload this page to see it, or contact support if it still does not show.",
+      "onHold": "You already have a plan waiting on a payment. Update your card on it instead of buying again.",
+      "checkoutOpen": "You already have a checkout open. Finish it there, or try again tomorrow.",
+      "reopenCheckout": "Reopen checkout",
+      "checkoutInProgress": "A checkout is already being created. Try again in a moment.",
+      "tryAgain": "Try again"
     }
   },
   "subscription": {
     "title": "Subscription",
     "changePlan": "Change Plan",
     "status": "Status",
-    "nextBillingDate": "Next Billing Date"
+    "nextBillingDate": "Next Billing Date",
+    "manageBilling": "Manage Billing",
+    "manageBillingFallback": "Had a subscription before? Manage your billing details anytime.",
+    "paymentFailed": {
+      "title": "Payment failed",
+      "message": "We couldn't process your last payment, so your plan was moved to Free. Use Manage Billing above to update your payment method and restore your plan.",
+      "onHoldMessage": "We couldn't process your last payment, so your plan was moved to Free. Update your card to pay what's due and restore your plan."
+    },
+    "updateCard": {
+      "error": "Couldn't open the card update",
+      "errorBody": "Please try again later.",
+      "button": "Update your card"
+    }
   },
   "googleSheets": {
     "title": "Google Sheets",
