@@ -1007,5 +1007,10 @@
     "skip": "Skip",
     "createNew": "Create New",
     "overwrite": "Overwrite"
+  },
+  "paymentFailedAlert": {
+    "title": "Payment failed.",
+    "message": "Your plan was moved to Free.",
+    "fixLink": "Review & fix billing"
   }
 }
