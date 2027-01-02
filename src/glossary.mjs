@@ -127,6 +127,30 @@ const GLOSSARY = {
     sw: 'Tayari kunatayarishwa malipo. Jaribu tena baada ya muda mfupi.',
     fil: 'May ginagawa nang checkout. Subukan muli maya-maya.'
   },
+  "We couldn't process your last payment, so your plan was moved to Free. Use Manage Billing above to update your payment method and restore your plan.": {
+    'zh-cn': '我们无法处理您上次的付款，因此您的套餐已降级为免费套餐。请使用上方的“管理账单”更新您的付款方式并恢复您的套餐。',
+    'zh-tw': '我們無法處理您上次的付款，因此您的套餐已降級為免費套餐。請使用上方的「管理帳單」更新您的付款方式並恢復您的套餐。',
+    fr: "Nous n'avons pas pu traiter votre dernier paiement ; votre abonnement est donc passé en version gratuite. Utilisez la section « Gérer la facturation » ci-dessus pour modifier votre mode de paiement et rétablir votre abonnement.",
+    ko: "최근 결제 처리가 실패하여 요금제가 무료로 전환되었습니다. 결제 방법을 업데이트하고 요금제를 복원하려면 위의 '결제 관리'를 이용하세요.",
+    sv: 'Vi kunde inte behandla din senaste betalning, så din plan har flyttats till Gratis. Använd Hantera fakturering ovan för att uppdatera din betalningsmetod och återställa din plan.',
+    pt: 'Não foi possível processar seu último pagamento, por isso seu plano foi alterado para o plano gratuito. Use a opção "Gerenciar cobrança" acima para atualizar sua forma de pagamento e restaurar seu plano.',
+    ja: '前回のお支払い処理ができなかったため、お客様のプランは無料プランに移行されました。上記の「請求情報の管理」からお支払い方法を更新し、プランを復元してください。',
+    nl: "Uw laatste betaling is niet verwerkt, waardoor uw abonnement is omgezet naar een gratis abonnement. Gebruik 'Facturering beheren' hierboven om uw betaalmethode bij te werken en uw abonnement te herstellen.",
+    de: 'Ihre letzte Zahlung konnte nicht verarbeitet werden, daher wurde Ihr Tarif auf „Kostenlos“ umgestellt. Nutzen Sie die Option „Abrechnung verwalten“ oben, um Ihre Zahlungsmethode zu aktualisieren und Ihren Tarif wiederherzustellen.',
+    es: 'No pudimos procesar tu último pago, por lo que tu plan pasó a ser gratuito. Usa la opción "Gestionar facturación" (arriba) para actualizar tu método de pago y reactivar tu plan.',
+    vi: 'Chúng tôi không thể xử lý khoản thanh toán cuối cùng của bạn, vì vậy gói dịch vụ của bạn đã được chuyển sang Miễn phí. Vui lòng sử dụng mục Quản lý thanh toán ở trên để cập nhật phương thức thanh toán và khôi phục gói dịch vụ của bạn.',
+    fi: 'Emme voineet käsitellä viimeisintä maksuasi, joten sopimuksesi siirrettiin ilmaiseen sopimukseen. Päivitä maksutapasi ja palauta sopimuksesi yllä olevalla Laskutuksen hallinta -toiminnolla.',
+    ar: 'لم نتمكن من معالجة دفعتك الأخيرة، لذا تم تحويل خطتك إلى الخطة المجانية. استخدم "إدارة الفواتير" أعلاه لتحديث طريقة الدفع واستعادة خطتك.',
+    it: 'Non è stato possibile elaborare il tuo ultimo pagamento, pertanto il tuo piano è stato convertito in Gratuito. Utilizza la sezione Gestisci fatturazione qui sopra per aggiornare il metodo di pagamento e ripristinare il tuo piano.',
+    ru: 'Мы не смогли обработать ваш последний платеж, поэтому ваш тарифный план был переведен на бесплатный. Воспользуйтесь разделом «Управление платежами» выше, чтобы изменить способ оплаты и восстановить свой тарифный план.',
+    id: 'Kami tidak dapat memproses pembayaran terakhir Anda, sehingga paket Anda diubah menjadi Gratis. Gunakan Kelola Tagihan di atas untuk memperbarui metode pembayaran Anda dan memulihkan paket Anda.',
+    hi: 'हम आपका पिछला भुगतान संसाधित नहीं कर सके, इसलिए आपकी योजना निःशुल्क कर दी गई है। कृपया भुगतान विधि को अपडेट करने और अपनी योजना को पुनर्स्थापित करने के लिए ऊपर दिए गए बिलिंग प्रबंधित करें विकल्प का उपयोग करें।',
+    bg: 'Не успяхме да обработим последното ви плащане, затова планът ви беше преместен на „Безплатен“. Използвайте „Управление на фактурирането“ по-горе, за да актуализирате начина си на плащане и да възстановите плана си.',
+    pl: 'Nie mogliśmy przetworzyć Twojej ostatniej płatności, więc Twój plan został przeniesiony na plan bezpłatny. Skorzystaj z opcji „Zarządzaj rozliczeniami” powyżej, aby zaktualizować metodę płatności i przywrócić plan.',
+    th: 'เราไม่สามารถดำเนินการชำระเงินครั้งล่าสุดของคุณได้ดังนั้นแพ็กเกจของคุณจึงถูกเปลี่ยนเป็นแบบฟรีโปรดใช้เมนู "จัดการการเรียกเก็บเงิน" ด้านบนเพื่ออัปเดตวิธีการชำระเงินและกู้คืนแพ็กเกจของคุณ',
+    sw: 'Hatukuweza kushughulikia malipo yako ya mwisho, kwa hivyo mpango wako ulihamishiwa kwenye Bure. Tumia Dhibiti Bili hapo juu kusasisha njia yako ya malipo na kurejesha mpango wako.',
+    fil: 'Hindi namin maproseso ang iyong huling bayad, kaya inilipat ang iyong plano sa Libre. Gamitin ang Pamahalaan ang Pagsingil sa itaas upang i-update ang iyong paraan ng pagbabayad at ibalik ang iyong plano.'
+  },
   'Manage Billing': {
     'zh-cn': '管理账单',
     'zh-tw': '管理帳單',
@@ -244,7 +268,7 @@ const GLOSSARY = {
     bg: 'Вашият план беше преместен на „Безплатен“.',
     pl: 'Twój plan został przeniesiony do wersji bezpłatnej.',
     th: 'แพ็กเกจของคุณถูกย้ายไปเป็นแพ็กเกจฟรีแล้ว',
-    sw: 'Mpango wako umehamishiwa Free.',
+    sw: 'Mpango wako umehamishiwa Bure.',
     fil: 'Inilipat ang iyong plano sa Libre.'
   },
   // Side panel review ask: whole strings, because Translate got three of them wrong

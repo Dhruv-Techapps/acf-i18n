@@ -1010,7 +1010,7 @@
   },
   "paymentFailedAlert": {
     "title": "Malipo yameshindwa.",
-    "message": "Mpango wako umehamishiwa Free.",
+    "message": "Mpango wako umehamishiwa Bure.",
     "fixLink": "Kagua na urekebishe bili"
   }
 }
