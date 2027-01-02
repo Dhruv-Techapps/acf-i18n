@@ -341,7 +341,7 @@
     "changePlan": "변경 계획",
     "status": "상태",
     "nextBillingDate": "다음 청구일",
-    "manageBilling": "청구 관리",
+    "manageBilling": "결제 관리",
     "manageBillingFallback": "이전에 구독 서비스를 이용하셨나요? 언제든지 결제 정보를 관리하세요.",
     "paymentFailed": {
       "title": "결제 실패",

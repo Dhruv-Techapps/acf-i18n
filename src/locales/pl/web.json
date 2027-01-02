@@ -329,7 +329,7 @@
     },
     "conflict": {
       "planExists": "Masz już aktywny plan na tym koncie, więc nie musisz nic kupować. Odśwież tę stronę, aby go zobaczyć, lub skontaktuj się z pomocą techniczną, jeśli nadal się nie wyświetla.",
-      "onHold": "Masz już plan płatności. Zaktualizuj kartę, zamiast kupować ponownie.",
+      "onHold": "Masz już plan oczekujący na płatność. Zaktualizuj w nim kartę, zamiast kupować ponownie.",
       "checkoutOpen": "Masz już otwartą transakcję. Dokończ ją tam lub spróbuj ponownie jutro.",
       "reopenCheckout": "Otwórz ponownie kasę",
       "checkoutInProgress": "Płatność jest już tworzona. Spróbuj ponownie za chwilę.",

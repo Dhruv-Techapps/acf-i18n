@@ -341,7 +341,7 @@
     "changePlan": "変更計画",
     "status": "状態",
     "nextBillingDate": "次回の請求日",
-    "manageBilling": "請求管理",
+    "manageBilling": "請求情報の管理",
     "manageBillingFallback": "以前定期購読をご利用されていましたか？いつでも請求情報を管理できます。",
     "paymentFailed": {
       "title": "支払いが失敗しました",

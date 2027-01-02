@@ -330,7 +330,7 @@
     "conflict": {
       "planExists": "Tayari una mpango unaotumika kwenye akaunti hii, kwa hivyo hakuna cha kununua. Pakia upya ukurasa huu ili uuone, au wasiliana na usaidizi ikiwa bado hauonekani.",
       "onHold": "Tayari una mpango unaosubiri malipo. Sasisha kadi yako badala ya kununua tena.",
-      "checkoutOpen": "Tayari una muda wa kulipa umeanza. Malizia hapo, au jaribu tena kesho.",
+      "checkoutOpen": "Tayari una malipo yaliyofunguliwa. Yakamilishe hapo, au jaribu tena kesho.",
       "reopenCheckout": "Fungua tena malipo",
       "checkoutInProgress": "Tayari kunatayarishwa malipo. Jaribu tena baada ya muda mfupi.",
       "tryAgain": "Jaribu tena"
@@ -341,7 +341,7 @@
     "changePlan": "Mpango wa Mabadiliko",
     "status": "Hali",
     "nextBillingDate": "Tarehe Inayofuata ya Kulipa",
-    "manageBilling": "Dhibiti Malipo",
+    "manageBilling": "Dhibiti Bili",
     "manageBillingFallback": "Umewahi kujisajili hapo awali? Dhibiti maelezo yako ya bili wakati wowote.",
     "paymentFailed": {
       "title": "Malipo yameshindwa",

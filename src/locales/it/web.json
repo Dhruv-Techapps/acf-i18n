@@ -331,7 +331,7 @@
       "planExists": "Hai già un piano attivo su questo account, quindi non c'è nulla da acquistare. Ricarica questa pagina per visualizzarlo oppure contatta l'assistenza se non lo vedi ancora.",
       "onHold": "Hai già un piano tariffario in attesa di pagamento. Aggiorna i dati della tua carta anziché effettuare un nuovo acquisto.",
       "checkoutOpen": "Hai già una procedura di pagamento aperta. Completala lì, oppure riprova domani.",
-      "reopenCheckout": "Riaprire la cassa",
+      "reopenCheckout": "Riapri la pagina di pagamento",
       "checkoutInProgress": "È già in corso la creazione di una richiesta di pagamento. Riprova tra un attimo.",
       "tryAgain": "Riprova"
     }
@@ -341,7 +341,7 @@
     "changePlan": "Piano di modifica",
     "status": "Stato",
     "nextBillingDate": "Prossima data di fatturazione",
-    "manageBilling": "Gestisci la fatturazione",
+    "manageBilling": "Gestisci fatturazione",
     "manageBillingFallback": "Avevi già un abbonamento in passato? Puoi gestire i tuoi dati di fatturazione in qualsiasi momento.",
     "paymentFailed": {
       "title": "Pagamento non riuscito",
@@ -349,7 +349,7 @@
       "onHoldMessage": "Non è stato possibile elaborare il tuo ultimo pagamento, pertanto il tuo piano è stato convertito in Gratuito. Aggiorna i dati della tua carta per saldare il debito e ripristinare il tuo piano."
     },
     "updateCard": {
-      "error": "Impossibile aprire l'aggiornamento della scheda",
+      "error": "Impossibile aprire l'aggiornamento della carta",
       "errorBody": "Si prega di riprovare più tardi.",
       "button": "Aggiorna la tua carta"
     }

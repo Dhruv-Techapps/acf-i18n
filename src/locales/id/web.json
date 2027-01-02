@@ -329,9 +329,9 @@
     },
     "conflict": {
       "planExists": "Anda sudah memiliki paket aktif di akun ini, jadi tidak ada yang perlu dibeli. Muat ulang halaman ini untuk melihatnya, atau hubungi dukungan jika masih belum muncul.",
-      "onHold": "Anda sudah memiliki rencana pembayaran yang tertunda. Perbarui kartu Anda pada rencana tersebut daripada membeli lagi.",
+      "onHold": "Anda sudah memiliki paket yang menunggu pembayaran. Perbarui kartu Anda pada paket tersebut, jangan membeli lagi.",
       "checkoutOpen": "Anda sudah memiliki proses pembayaran yang terbuka. Selesaikan di sana, atau coba lagi besok.",
-      "reopenCheckout": "Buka kembali proses pembayaran.",
+      "reopenCheckout": "Buka kembali pembayaran",
       "checkoutInProgress": "Proses pembayaran sedang berlangsung. Coba lagi sebentar lagi.",
       "tryAgain": "Coba lagi"
     }
@@ -341,7 +341,7 @@
     "changePlan": "Rencana Perubahan",
     "status": "Status",
     "nextBillingDate": "Tanggal Penagihan Berikutnya",
-    "manageBilling": "Kelola Penagihan",
+    "manageBilling": "Kelola Tagihan",
     "manageBillingFallback": "Pernah berlangganan sebelumnya? Kelola detail penagihan Anda kapan saja.",
     "paymentFailed": {
       "title": "Pembayaran gagal",

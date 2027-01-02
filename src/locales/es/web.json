@@ -331,7 +331,7 @@
       "planExists": "Ya tienes un plan activo en esta cuenta, así que no hay nada que comprar. Actualiza esta página para verlo o contacta con soporte si aún no aparece.",
       "onHold": "Ya tienes un plan pendiente de pago. Actualiza tu tarjeta en lugar de volver a comprar.",
       "checkoutOpen": "Ya tienes una página de pago abierta. Finalízala ahí o inténtalo de nuevo mañana.",
-      "reopenCheckout": "Reabrir la caja",
+      "reopenCheckout": "Reabrir la página de pago",
       "checkoutInProgress": "Ya se está creando un proceso de pago. Inténtalo de nuevo en un momento.",
       "tryAgain": "Intentar otra vez"
     }
@@ -341,7 +341,7 @@
     "changePlan": "Plan de cambio",
     "status": "Estado",
     "nextBillingDate": "Próxima fecha de facturación",
-    "manageBilling": "Gestionar la facturación",
+    "manageBilling": "Gestionar facturación",
     "manageBillingFallback": "¿Ya tenías una suscripción? Gestiona tus datos de facturación cuando quieras.",
     "paymentFailed": {
       "title": "El pago falló",

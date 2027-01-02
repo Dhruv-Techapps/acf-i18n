@@ -331,7 +331,7 @@
       "planExists": "Bạn đã có gói dịch vụ đang hoạt động trên tài khoản này rồi, vì vậy không cần mua gì thêm. Hãy tải lại trang này để xem gói dịch vụ, hoặc liên hệ bộ phận hỗ trợ nếu vẫn không thấy.",
       "onHold": "Bạn đã có sẵn gói cước đang chờ thanh toán. Hãy cập nhật thông tin thẻ tín dụng của bạn thay vì mua lại.",
       "checkoutOpen": "Bạn đã mở một đơn hàng thanh toán rồi. Hãy hoàn tất giao dịch ở đó, hoặc thử lại vào ngày mai.",
-      "reopenCheckout": "Mở lại quầy thanh toán",
+      "reopenCheckout": "Mở lại trang thanh toán",
       "checkoutInProgress": "Quá trình thanh toán đang được tiến hành. Vui lòng thử lại sau.",
       "tryAgain": "Hãy thử lại"
     }
@@ -341,7 +341,7 @@
     "changePlan": "Kế hoạch thay đổi",
     "status": "Trạng thái",
     "nextBillingDate": "Ngày lập hóa đơn tiếp theo",
-    "manageBilling": "Quản lý hóa đơn",
+    "manageBilling": "Quản lý thanh toán",
     "manageBillingFallback": "Trước đây bạn đã từng đăng ký dịch vụ? Quản lý thông tin thanh toán của bạn bất cứ lúc nào.",
     "paymentFailed": {
       "title": "Thanh toán thất bại",

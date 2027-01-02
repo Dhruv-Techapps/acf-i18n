@@ -329,9 +329,9 @@
     },
     "conflict": {
       "planExists": "Vous disposez déjà d'un abonnement actif sur ce compte ; aucun achat n'est donc nécessaire. Rechargez cette page pour l'afficher, ou contactez l'assistance si elle ne s'affiche toujours pas.",
-      "onHold": "Vous avez déjà un abonnement en attente de paiement. Mettez à jour votre carte au lieu de renouveler votre abonnement.",
+      "onHold": "Vous avez déjà un abonnement en attente de paiement. Mettez à jour votre carte au lieu d'en acheter un nouveau.",
       "checkoutOpen": "Vous avez déjà une commande en cours. Finalisez-la là, ou réessayez demain.",
-      "reopenCheckout": "Rouvrir la caisse",
+      "reopenCheckout": "Rouvrir la page de paiement",
       "checkoutInProgress": "Une commande est déjà en cours de création. Veuillez réessayer dans un instant.",
       "tryAgain": "Essayer à nouveau"
     }

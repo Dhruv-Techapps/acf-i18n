@@ -332,7 +332,7 @@
       "onHold": "Sinulla on jo maksua odottava liittymä. Päivitä korttisi siihen sen sijaan, että ostaisit uudelleen.",
       "checkoutOpen": "Sinulla on jo kassa avoinna. Viimeistele se siellä tai yritä uudelleen huomenna.",
       "reopenCheckout": "Avaa kassa uudelleen",
-      "checkoutInProgress": "Kassalle tehdään jo ilmoitusta. Yritä uudelleen hetken kuluttua.",
+      "checkoutInProgress": "Maksutapahtumaa luodaan jo. Yritä uudelleen hetken kuluttua.",
       "tryAgain": "Yritä uudelleen"
     }
   },
@@ -341,7 +341,7 @@
     "changePlan": "Muuta suunnitelmaa",
     "status": "Status",
     "nextBillingDate": "Seuraava laskutuspäivä",
-    "manageBilling": "Hallinnoi laskutusta",
+    "manageBilling": "Laskutuksen hallinta",
     "manageBillingFallback": "Oliko sinulla aiemmin tilaus? Voit hallita laskutustietojasi milloin tahansa.",
     "paymentFailed": {
       "title": "Maksu epäonnistui",

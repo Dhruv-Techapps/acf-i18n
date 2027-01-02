@@ -341,7 +341,7 @@
     "changePlan": "Plano de mudança",
     "status": "Status",
     "nextBillingDate": "Próxima data de faturamento",
-    "manageBilling": "Gerenciar faturamento",
+    "manageBilling": "Gerenciar cobrança",
     "manageBillingFallback": "Já teve uma assinatura? Gerencie seus dados de cobrança a qualquer momento.",
     "paymentFailed": {
       "title": "Pagamento falhou",

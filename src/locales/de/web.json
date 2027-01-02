@@ -329,7 +329,7 @@
     },
     "conflict": {
       "planExists": "Sie haben bereits einen aktiven Tarif für dieses Konto, daher müssen Sie nichts kaufen. Laden Sie diese Seite neu, um den Tarif zu sehen, oder kontaktieren Sie den Support, falls er weiterhin nicht angezeigt wird.",
-      "onHold": "Sie haben bereits einen Zahlungsplan, der auf eine Zahlung wartet. Aktualisieren Sie Ihre Kartendaten, anstatt einen neuen Vertrag abzuschließen.",
+      "onHold": "Sie haben bereits einen Tarif, für den noch eine Zahlung aussteht. Aktualisieren Sie dort Ihre Karte, anstatt erneut zu kaufen.",
       "checkoutOpen": "Sie haben bereits einen Bestellvorgang geöffnet. Schließen Sie ihn dort ab oder versuchen Sie es morgen erneut.",
       "reopenCheckout": "Kasse erneut öffnen",
       "checkoutInProgress": "Ein Bestellvorgang wird bereits erstellt. Bitte versuchen Sie es in Kürze erneut.",
