@@ -326,13 +326,33 @@
       "note": "Koska näitä maksuja ei käsitellä automaattisen kassaprosessin kautta, otamme paketit käyttöön manuaalisesti, ja se voi kestää jopa 72 tuntia. Palvelukatkosten välttämiseksi suosittelemme maksamaan etukäteen vähintään 3–6 kuukautta kerrallaan.",
       "contactPrompt": "Onko sinulla jokin muu kysymys tai haluatko vain ottaa yhteyttä?",
       "contactUs": "Ota yhteyttä"
+    },
+    "conflict": {
+      "planExists": "Sinulla on jo aktiivinen sopimus tällä tilillä, joten ei ole mitään ostettavaa. Lataa tämä sivu uudelleen nähdäksesi sen tai ota yhteyttä tukeen, jos se ei vieläkään näy.",
+      "onHold": "Sinulla on jo maksua odottava liittymä. Päivitä korttisi siihen sen sijaan, että ostaisit uudelleen.",
+      "checkoutOpen": "Sinulla on jo kassa avoinna. Viimeistele se siellä tai yritä uudelleen huomenna.",
+      "reopenCheckout": "Avaa kassa uudelleen",
+      "checkoutInProgress": "Kassalle tehdään jo ilmoitusta. Yritä uudelleen hetken kuluttua.",
+      "tryAgain": "Yritä uudelleen"
     }
   },
   "subscription": {
     "title": "Tilaus",
     "changePlan": "Muuta suunnitelmaa",
     "status": "Status",
-    "nextBillingDate": "Seuraava laskutuspäivä"
+    "nextBillingDate": "Seuraava laskutuspäivä",
+    "manageBilling": "Hallinnoi laskutusta",
+    "manageBillingFallback": "Oliko sinulla aiemmin tilaus? Voit hallita laskutustietojasi milloin tahansa.",
+    "paymentFailed": {
+      "title": "Maksu epäonnistui",
+      "message": "Emme voineet käsitellä viimeisintä maksuasi, joten sopimuksesi siirrettiin ilmaiseen sopimukseen. Päivitä maksutapasi ja palauta sopimuksesi yllä olevalla Laskutuksen hallinta -toiminnolla.",
+      "onHoldMessage": "Emme voineet käsitellä viimeisintä maksuasi, joten liittymäsi muutettiin ilmaiseksi. Päivitä korttisi maksaaksesi erääntyneet maksut ja palauttaaksesi liittymäsi."
+    },
+    "updateCard": {
+      "error": "Kortin päivitystä ei voitu avata",
+      "errorBody": "Yritä myöhemmin uudelleen.",
+      "button": "Päivitä korttisi"
+    }
   },
   "googleSheets": {
     "title": "Google-taulukot",
@@ -987,5 +1007,10 @@
     "skip": "Ohita",
     "createNew": "Luo uusi",
     "overwrite": "Korvaa"
+  },
+  "paymentFailedAlert": {
+    "title": "Maksu epäonnistui.",
+    "message": "Tilauksesi siirrettiin maksuttomaksi.",
+    "fixLink": "Tarkista ja korjaa laskutus"
   }
 }

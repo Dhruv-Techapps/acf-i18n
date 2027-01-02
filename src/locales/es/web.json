@@ -326,13 +326,33 @@
       "note": "Dado que estos pagos no se procesan mediante nuestro sistema de pago automatizado, activamos los planes manualmente, lo que puede tardar hasta 72 horas. Para evitar interrupciones en el servicio, recomendamos prepagar al menos de 3 a 6 meses por adelantado.",
       "contactPrompt": "¿Tienes alguna otra pregunta o simplemente quieres ponerte en contacto con nosotros?",
       "contactUs": "Contáctanos"
+    },
+    "conflict": {
+      "planExists": "Ya tienes un plan activo en esta cuenta, así que no hay nada que comprar. Actualiza esta página para verlo o contacta con soporte si aún no aparece.",
+      "onHold": "Ya tienes un plan pendiente de pago. Actualiza tu tarjeta en lugar de volver a comprar.",
+      "checkoutOpen": "Ya tienes una página de pago abierta. Finalízala ahí o inténtalo de nuevo mañana.",
+      "reopenCheckout": "Reabrir la caja",
+      "checkoutInProgress": "Ya se está creando un proceso de pago. Inténtalo de nuevo en un momento.",
+      "tryAgain": "Intentar otra vez"
     }
   },
   "subscription": {
     "title": "Suscripción",
     "changePlan": "Plan de cambio",
     "status": "Estado",
-    "nextBillingDate": "Próxima fecha de facturación"
+    "nextBillingDate": "Próxima fecha de facturación",
+    "manageBilling": "Gestionar la facturación",
+    "manageBillingFallback": "¿Ya tenías una suscripción? Gestiona tus datos de facturación cuando quieras.",
+    "paymentFailed": {
+      "title": "El pago falló",
+      "message": "No pudimos procesar tu último pago, por lo que tu plan pasó a ser gratuito. Usa la opción \"Gestionar facturación\" (arriba) para actualizar tu método de pago y reactivar tu plan.",
+      "onHoldMessage": "No pudimos procesar tu último pago, por lo que tu plan pasó a ser gratuito. Actualiza tu tarjeta para pagar lo que debes y reactivar tu plan."
+    },
+    "updateCard": {
+      "error": "No se pudo abrir la actualización de la tarjeta.",
+      "errorBody": "Por favor, inténtelo de nuevo más tarde.",
+      "button": "Actualiza tu tarjeta"
+    }
   },
   "googleSheets": {
     "title": "Hojas de cálculo de Google",
@@ -987,5 +1007,10 @@
     "skip": "Saltar",
     "createNew": "Crear nuevo",
     "overwrite": "Exagerar"
+  },
+  "paymentFailedAlert": {
+    "title": "El pago ha fallado.",
+    "message": "Tu plan se cambió a gratuito.",
+    "fixLink": "Revisar y corregir la facturación"
   }
 }

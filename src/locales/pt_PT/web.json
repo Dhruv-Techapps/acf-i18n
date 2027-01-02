@@ -326,13 +326,33 @@
       "note": "Como esses pagamentos não são processados pelo nosso sistema de pagamento automatizado, ativamos os planos manualmente, o que pode levar até 72 horas. Para evitar interrupções no serviço, recomendamos o pagamento antecipado de pelo menos 3 a 6 meses.",
       "contactPrompt": "Tem alguma outra pergunta ou simplesmente quer entrar em contato?",
       "contactUs": "Contate-nos"
+    },
+    "conflict": {
+      "planExists": "Você já possui um plano ativo nesta conta, portanto não há nada para comprar. Recarregue esta página para visualizá-lo ou entre em contato com o suporte caso ainda não apareça.",
+      "onHold": "Você já tem um plano aguardando pagamento. Atualize seu cartão em vez de fazer uma nova compra.",
+      "checkoutOpen": "Você já tem uma compra aberta. Finalize-a por lá ou tente novamente amanhã.",
+      "reopenCheckout": "Reabrir o checkout",
+      "checkoutInProgress": "Um pedido de finalização de compra já está sendo criado. Tente novamente em instantes.",
+      "tryAgain": "Tente novamente"
     }
   },
   "subscription": {
     "title": "Subscrição",
     "changePlan": "Plano de mudança",
     "status": "Status",
-    "nextBillingDate": "Próxima data de faturamento"
+    "nextBillingDate": "Próxima data de faturamento",
+    "manageBilling": "Gerenciar faturamento",
+    "manageBillingFallback": "Já teve uma assinatura? Gerencie seus dados de cobrança a qualquer momento.",
+    "paymentFailed": {
+      "title": "Pagamento falhou",
+      "message": "Não foi possível processar seu último pagamento, por isso seu plano foi alterado para o plano gratuito. Use a opção \"Gerenciar cobrança\" acima para atualizar sua forma de pagamento e restaurar seu plano.",
+      "onHoldMessage": "Não foi possível processar seu último pagamento, por isso seu plano foi alterado para o plano gratuito. Atualize seu cartão para pagar o valor devido e restaurar seu plano."
+    },
+    "updateCard": {
+      "error": "Não foi possível abrir a atualização do cartão.",
+      "errorBody": "Por favor, tente novamente mais tarde.",
+      "button": "Atualize seu cartão"
+    }
   },
   "googleSheets": {
     "title": "Planilhas Google",
@@ -987,5 +1007,10 @@
     "skip": "Pular",
     "createNew": "Criar novo",
     "overwrite": "Sobrescrever"
+  },
+  "paymentFailedAlert": {
+    "title": "O pagamento falhou.",
+    "message": "Seu plano foi transferido para a versão gratuita.",
+    "fixLink": "Revisar e corrigir a faturação"
   }
 }

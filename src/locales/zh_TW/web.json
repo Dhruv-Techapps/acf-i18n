@@ -326,13 +326,33 @@
       "note": "由於這些付款並非透過我們的自動結帳系統處理，我們需要手動啟用套餐，這可能需要長達 72 小時。為避免服務中斷，我們建議您一次預付至少 3-6 個月的費用。",
       "contactPrompt": "您還有其他問題，或只是想聯絡我們？",
       "contactUs": "聯絡我們"
+    },
+    "conflict": {
+      "planExists": "您的帳戶已有一個有效的套餐，因此無需購買任何內容。請重新整理此頁面查看，如果仍然看不到，請聯絡客服。",
+      "onHold": "您已有待付款的分期付款計劃。請更新您的信用卡信息，無需再次購買。",
+      "checkoutOpen": "您已經開啟了一個結帳頁面。請在那裡完成結帳，或明天再試。",
+      "reopenCheckout": "重新開啟結帳頁面",
+      "checkoutInProgress": "結帳流程正在進行中。請稍後再試。",
+      "tryAgain": "再試一次"
     }
   },
   "subscription": {
     "title": "訂閱",
     "changePlan": "變更計劃",
     "status": "地位",
-    "nextBillingDate": "下一個帳單日期"
+    "nextBillingDate": "下一個帳單日期",
+    "manageBilling": "管理帳單",
+    "manageBillingFallback": "之前訂閱過？隨時可以管理您的帳單資訊。",
+    "paymentFailed": {
+      "title": "付款失敗",
+      "message": "我們無法處理您上次的付款，因此您的套餐已降級為免費套餐。請使用上方的「管理帳單」更新您的付款方式並恢復您的套餐。",
+      "onHoldMessage": "我們無法處理您上次的付款，因此您的套餐已更改為免費。請更新您的銀行卡資訊以支付到期款項，並恢復您的套餐。"
+    },
+    "updateCard": {
+      "error": "無法開啟卡片更新",
+      "errorBody": "請稍後再試。",
+      "button": "更新您的卡片"
+    }
   },
   "googleSheets": {
     "title": "Google 試算表",
@@ -987,5 +1007,10 @@
     "skip": "跳過",
     "createNew": "創建新",
     "overwrite": "覆蓋"
+  },
+  "paymentFailedAlert": {
+    "title": "付款失敗。",
+    "message": "您的套餐已升級為免費套餐。",
+    "fixLink": "審核並修正帳單。"
   }
 }

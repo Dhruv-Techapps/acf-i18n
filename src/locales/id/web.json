@@ -326,13 +326,33 @@
       "note": "Karena pembayaran ini tidak diproses melalui sistem pembayaran otomatis kami, kami mengaktifkan paket secara manual dan prosesnya dapat memakan waktu hingga 72 jam. Untuk menghindari jeda layanan, kami sarankan untuk melakukan pembayaran di muka minimal 3–6 bulan sekaligus.",
       "contactPrompt": "Punya pertanyaan lain, atau hanya ingin menghubungi kami?",
       "contactUs": "Hubungi kami"
+    },
+    "conflict": {
+      "planExists": "Anda sudah memiliki paket aktif di akun ini, jadi tidak ada yang perlu dibeli. Muat ulang halaman ini untuk melihatnya, atau hubungi dukungan jika masih belum muncul.",
+      "onHold": "Anda sudah memiliki rencana pembayaran yang tertunda. Perbarui kartu Anda pada rencana tersebut daripada membeli lagi.",
+      "checkoutOpen": "Anda sudah memiliki proses pembayaran yang terbuka. Selesaikan di sana, atau coba lagi besok.",
+      "reopenCheckout": "Buka kembali proses pembayaran.",
+      "checkoutInProgress": "Proses pembayaran sedang berlangsung. Coba lagi sebentar lagi.",
+      "tryAgain": "Coba lagi"
     }
   },
   "subscription": {
     "title": "Langganan",
     "changePlan": "Rencana Perubahan",
     "status": "Status",
-    "nextBillingDate": "Tanggal Penagihan Berikutnya"
+    "nextBillingDate": "Tanggal Penagihan Berikutnya",
+    "manageBilling": "Kelola Penagihan",
+    "manageBillingFallback": "Pernah berlangganan sebelumnya? Kelola detail penagihan Anda kapan saja.",
+    "paymentFailed": {
+      "title": "Pembayaran gagal",
+      "message": "Kami tidak dapat memproses pembayaran terakhir Anda, sehingga paket Anda diubah menjadi Gratis. Gunakan Kelola Tagihan di atas untuk memperbarui metode pembayaran Anda dan memulihkan paket Anda.",
+      "onHoldMessage": "Kami tidak dapat memproses pembayaran terakhir Anda, sehingga paket Anda diubah menjadi Gratis. Perbarui kartu Anda untuk membayar tagihan dan mengaktifkan kembali paket Anda."
+    },
+    "updateCard": {
+      "error": "Tidak dapat membuka pembaruan kartu.",
+      "errorBody": "Silakan coba lagi nanti.",
+      "button": "Perbarui kartu Anda"
+    }
   },
   "googleSheets": {
     "title": "Google Sheets",
@@ -987,5 +1007,10 @@
     "skip": "Melewati",
     "createNew": "Buat Baru",
     "overwrite": "Timpa"
+  },
+  "paymentFailedAlert": {
+    "title": "Pembayaran gagal.",
+    "message": "Paket langganan Anda telah dipindahkan ke kategori Gratis.",
+    "fixLink": "Tinjau & perbaiki tagihan"
   }
 }

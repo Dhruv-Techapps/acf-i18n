@@ -326,13 +326,33 @@
       "note": "Kwa kuwa malipo haya hayashughulikiwi kupitia malipo yetu ya kiotomatiki, tunawezesha mipango kwa mikono na inaweza kuchukua hadi saa 72. Ili kuepuka pengo katika huduma, tunapendekeza ulipe mapema angalau miezi 3-6 kwa wakati mmoja.",
       "contactPrompt": "Una swali tofauti, au unataka tu kuwasiliana?",
       "contactUs": "Wasiliana Nasi"
+    },
+    "conflict": {
+      "planExists": "Tayari una mpango unaotumika kwenye akaunti hii, kwa hivyo hakuna cha kununua. Pakia upya ukurasa huu ili uuone, au wasiliana na usaidizi ikiwa bado hauonekani.",
+      "onHold": "Tayari una mpango unaosubiri malipo. Sasisha kadi yako badala ya kununua tena.",
+      "checkoutOpen": "Tayari una muda wa kulipa umeanza. Malizia hapo, au jaribu tena kesho.",
+      "reopenCheckout": "Fungua tena malipo",
+      "checkoutInProgress": "Tayari kunatayarishwa malipo. Jaribu tena baada ya muda mfupi.",
+      "tryAgain": "Jaribu tena"
     }
   },
   "subscription": {
     "title": "Usajili",
     "changePlan": "Mpango wa Mabadiliko",
     "status": "Hali",
-    "nextBillingDate": "Tarehe Inayofuata ya Kulipa"
+    "nextBillingDate": "Tarehe Inayofuata ya Kulipa",
+    "manageBilling": "Dhibiti Malipo",
+    "manageBillingFallback": "Umewahi kujisajili hapo awali? Dhibiti maelezo yako ya bili wakati wowote.",
+    "paymentFailed": {
+      "title": "Malipo yameshindwa",
+      "message": "Hatukuweza kushughulikia malipo yako ya mwisho, kwa hivyo mpango wako ulihamishiwa kwenye Bure. Tumia Dhibiti Bili hapo juu kusasisha njia yako ya malipo na kurejesha mpango wako.",
+      "onHoldMessage": "Hatukuweza kushughulikia malipo yako ya mwisho, kwa hivyo mpango wako ulihamishiwa Bure. Sasisha kadi yako ili kulipa kinachodaiwa na kurejesha mpango wako."
+    },
+    "updateCard": {
+      "error": "Haikuweza kufungua sasisho la kadi",
+      "errorBody": "Tafadhali jaribu tena baadaye.",
+      "button": "Sasisha kadi yako"
+    }
   },
   "googleSheets": {
     "title": "Majedwali ya Google",
@@ -987,5 +1007,10 @@
     "skip": "Ruka",
     "createNew": "Unda Mpya",
     "overwrite": "Andika zaidi"
+  },
+  "paymentFailedAlert": {
+    "title": "Malipo yameshindwa.",
+    "message": "Mpango wako umehamishiwa Free.",
+    "fixLink": "Kagua na urekebishe bili"
   }
 }

@@ -326,13 +326,33 @@
       "note": "Vì các khoản thanh toán này không được xử lý thông qua hệ thống thanh toán tự động của chúng tôi, chúng tôi sẽ kích hoạt gói dịch vụ thủ công và quá trình này có thể mất đến 72 giờ. Để tránh gián đoạn dịch vụ, chúng tôi khuyên bạn nên trả trước ít nhất 3-6 tháng một lần.",
       "contactPrompt": "Bạn có câu hỏi khác, hoặc chỉ muốn liên hệ?",
       "contactUs": "Liên hệ với chúng tôi"
+    },
+    "conflict": {
+      "planExists": "Bạn đã có gói dịch vụ đang hoạt động trên tài khoản này rồi, vì vậy không cần mua gì thêm. Hãy tải lại trang này để xem gói dịch vụ, hoặc liên hệ bộ phận hỗ trợ nếu vẫn không thấy.",
+      "onHold": "Bạn đã có sẵn gói cước đang chờ thanh toán. Hãy cập nhật thông tin thẻ tín dụng của bạn thay vì mua lại.",
+      "checkoutOpen": "Bạn đã mở một đơn hàng thanh toán rồi. Hãy hoàn tất giao dịch ở đó, hoặc thử lại vào ngày mai.",
+      "reopenCheckout": "Mở lại quầy thanh toán",
+      "checkoutInProgress": "Quá trình thanh toán đang được tiến hành. Vui lòng thử lại sau.",
+      "tryAgain": "Hãy thử lại"
     }
   },
   "subscription": {
     "title": "Đăng ký",
     "changePlan": "Kế hoạch thay đổi",
     "status": "Trạng thái",
-    "nextBillingDate": "Ngày lập hóa đơn tiếp theo"
+    "nextBillingDate": "Ngày lập hóa đơn tiếp theo",
+    "manageBilling": "Quản lý hóa đơn",
+    "manageBillingFallback": "Trước đây bạn đã từng đăng ký dịch vụ? Quản lý thông tin thanh toán của bạn bất cứ lúc nào.",
+    "paymentFailed": {
+      "title": "Thanh toán thất bại",
+      "message": "Chúng tôi không thể xử lý khoản thanh toán cuối cùng của bạn, vì vậy gói dịch vụ của bạn đã được chuyển sang Miễn phí. Vui lòng sử dụng mục Quản lý thanh toán ở trên để cập nhật phương thức thanh toán và khôi phục gói dịch vụ của bạn.",
+      "onHoldMessage": "Chúng tôi không thể xử lý khoản thanh toán cuối cùng của bạn, vì vậy gói dịch vụ của bạn đã được chuyển sang gói Miễn phí. Vui lòng cập nhật thông tin thẻ để thanh toán số tiền còn nợ và khôi phục gói dịch vụ của bạn."
+    },
+    "updateCard": {
+      "error": "Không thể mở bản cập nhật thẻ",
+      "errorBody": "Vui lòng thử lại sau.",
+      "button": "Cập nhật thẻ của bạn"
+    }
   },
   "googleSheets": {
     "title": "Google Sheets",
@@ -987,5 +1007,10 @@
     "skip": "Nhảy",
     "createNew": "Tạo mới",
     "overwrite": "Ghi đè"
+  },
+  "paymentFailedAlert": {
+    "title": "Giao dịch thanh toán thất bại.",
+    "message": "Gói dịch vụ của bạn đã được chuyển sang gói Miễn phí.",
+    "fixLink": "Xem xét và sửa lỗi hóa đơn"
   }
 }

@@ -326,13 +326,33 @@
       "note": "Eftersom dessa betalningar inte behandlas via vår automatiska utcheckning aktiverar vi abonnemang manuellt och det kan ta upp till 72 timmar. För att undvika uppehåll i tjänsten rekommenderar vi att du förskottsbetalningar sker minst 3–6 månader i taget.",
       "contactPrompt": "Har du en annan fråga, eller vill du bara höra av dig?",
       "contactUs": "Kontakta oss"
+    },
+    "conflict": {
+      "planExists": "Du har redan en aktiv plan på det här kontot, så det finns inget att köpa. Ladda om den här sidan för att se den, eller kontakta supporten om den fortfarande inte visas.",
+      "onHold": "Du har redan en plan som väntar på en betalning. Uppdatera ditt kort istället för att köpa igen.",
+      "checkoutOpen": "Du har redan en öppen kassa. Slutför den där eller försök igen imorgon.",
+      "reopenCheckout": "Öppna kassan igen",
+      "checkoutInProgress": "En kassa skapas redan. Försök igen om en stund.",
+      "tryAgain": "Försök igen"
     }
   },
   "subscription": {
     "title": "Prenumeration",
     "changePlan": "Ändringsplan",
     "status": "Status",
-    "nextBillingDate": "Nästa faktureringsdatum"
+    "nextBillingDate": "Nästa faktureringsdatum",
+    "manageBilling": "Hantera fakturering",
+    "manageBillingFallback": "Har du haft en prenumeration tidigare? Hantera dina faktureringsuppgifter när som helst.",
+    "paymentFailed": {
+      "title": "Betalningen misslyckades",
+      "message": "Vi kunde inte behandla din senaste betalning, så din plan har flyttats till Gratis. Använd Hantera fakturering ovan för att uppdatera din betalningsmetod och återställa din plan.",
+      "onHoldMessage": "Vi kunde inte behandla din senaste betalning, så din plan har flyttats till Gratis. Uppdatera ditt kort för att betala det som förfaller och återställa din plan."
+    },
+    "updateCard": {
+      "error": "Kunde inte öppna kortuppdateringen",
+      "errorBody": "Försök igen senare.",
+      "button": "Uppdatera ditt kort"
+    }
   },
   "googleSheets": {
     "title": "Google Kalkylark",
@@ -987,5 +1007,10 @@
     "skip": "Hoppa",
     "createNew": "Skapa ny",
     "overwrite": "Skriva över"
+  },
+  "paymentFailedAlert": {
+    "title": "Betalningen misslyckades.",
+    "message": "Din plan har flyttats till Gratis.",
+    "fixLink": "Granska och åtgärda fakturering"
   }
 }

@@ -326,13 +326,33 @@
       "note": "Dahil hindi pinoproseso ang mga pagbabayad na ito sa pamamagitan ng aming awtomatikong pag-checkout, manu-mano naming pinapagana ang mga plano at maaari itong tumagal nang hanggang 72 oras. Upang maiwasan ang agwat sa serbisyo, inirerekomenda namin ang paunang pagbabayad nang hindi bababa sa 3-6 na buwan sa isang pagkakataon.",
       "contactPrompt": "May ibang tanong, o gusto lang makipag-ugnayan?",
       "contactUs": "Makipag-ugnayan sa Amin"
+    },
+    "conflict": {
+      "planExists": "Mayroon ka nang aktibong plano sa account na ito, kaya wala nang mabibili. I-reload ang pahinang ito para makita ito, o makipag-ugnayan sa suporta kung hindi pa rin ito lumalabas.",
+      "onHold": "Mayroon ka nang planong naghihintay ng bayad. I-update ang iyong card dito sa halip na bumili muli.",
+      "checkoutOpen": "Mayroon ka nang bukas na checkout. Tapusin mo na lang doon, o subukan ulit bukas.",
+      "reopenCheckout": "Buksan muli ang checkout",
+      "checkoutInProgress": "May ginagawa nang checkout. Subukan muli maya-maya.",
+      "tryAgain": "Subukan muli"
     }
   },
   "subscription": {
     "title": "Suskrisyon",
     "changePlan": "Baguhin ang Plano",
     "status": "Katayuan",
-    "nextBillingDate": "Susunod na Petsa ng Pagsingil"
+    "nextBillingDate": "Susunod na Petsa ng Pagsingil",
+    "manageBilling": "Pamahalaan ang Pagsingil",
+    "manageBillingFallback": "Nagkaroon ka na ba ng subscription dati? Pamahalaan ang iyong mga detalye sa pagsingil anumang oras.",
+    "paymentFailed": {
+      "title": "Nabigo ang pagbabayad",
+      "message": "Hindi namin maproseso ang iyong huling bayad, kaya inilipat ang iyong plano sa Libre. Gamitin ang Pamahalaan ang Pagsingil sa itaas upang i-update ang iyong paraan ng pagbabayad at ibalik ang iyong plano.",
+      "onHoldMessage": "Hindi namin maproseso ang iyong huling bayad, kaya inilipat ang iyong plano sa Libre. I-update ang iyong card upang mabayaran ang dapat bayaran at ibalik ang iyong plano."
+    },
+    "updateCard": {
+      "error": "Hindi mabuksan ang update ng card",
+      "errorBody": "Pakisubukang muli mamaya.",
+      "button": "I-update ang iyong card"
+    }
   },
   "googleSheets": {
     "title": "Mga Google Sheet",
@@ -987,5 +1007,10 @@
     "skip": "Laktawan",
     "createNew": "Gumawa ng Bago",
     "overwrite": "I-overwrite"
+  },
+  "paymentFailedAlert": {
+    "title": "Nabigo ang pagbabayad.",
+    "message": "Inilipat ang iyong plano sa Libre.",
+    "fixLink": "Suriin at ayusin ang pagsingil"
   }
 }

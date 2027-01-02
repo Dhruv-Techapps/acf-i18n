@@ -326,13 +326,33 @@
       "note": "Omdat deze betalingen niet via ons geautomatiseerde betaalsysteem worden verwerkt, activeren we abonnementen handmatig. Dit kan tot 72 uur duren. Om een onderbreking van de service te voorkomen, raden we aan om minimaal 3 tot 6 maanden vooruit te betalen.",
       "contactPrompt": "Heb je een andere vraag, of wil je gewoon even contact opnemen?",
       "contactUs": "Neem contact met ons op"
+    },
+    "conflict": {
+      "planExists": "Je hebt al een actief abonnement op dit account, dus je hoeft niets te kopen. Vernieuw deze pagina om het te zien, of neem contact op met de klantenservice als het nog steeds niet verschijnt.",
+      "onHold": "Je hebt al een abonnement waarvoor nog betaald moet worden. Werk je kaartgegevens bij in plaats van opnieuw een abonnement af te sluiten.",
+      "checkoutOpen": "Je hebt al een bestelling geopend. Rond deze af, of probeer het morgen opnieuw.",
+      "reopenCheckout": "Kassa opnieuw openen",
+      "checkoutInProgress": "Er wordt al een bestelling aangemaakt. Probeer het over een moment opnieuw.",
+      "tryAgain": "Probeer het opnieuw"
     }
   },
   "subscription": {
     "title": "Abonnement",
     "changePlan": "Wijzigingsplan",
     "status": "Status",
-    "nextBillingDate": "Volgende factuurdatum"
+    "nextBillingDate": "Volgende factuurdatum",
+    "manageBilling": "Facturering beheren",
+    "manageBillingFallback": "Had u al een abonnement? U kunt uw factuurgegevens op elk gewenst moment beheren.",
+    "paymentFailed": {
+      "title": "Betaling mislukt",
+      "message": "Uw laatste betaling is niet verwerkt, waardoor uw abonnement is omgezet naar een gratis abonnement. Gebruik 'Facturering beheren' hierboven om uw betaalmethode bij te werken en uw abonnement te herstellen.",
+      "onHoldMessage": "Uw laatste betaling is niet verwerkt, waardoor uw abonnement is omgezet naar een gratis abonnement. Werk uw kaartgegevens bij om het verschuldigde bedrag te betalen en uw abonnement te herstellen."
+    },
+    "updateCard": {
+      "error": "De kaartupdate kon niet worden geopend.",
+      "errorBody": "Probeer het later opnieuw.",
+      "button": "Werk uw kaart bij"
+    }
   },
   "googleSheets": {
     "title": "Google Sheets",
@@ -987,5 +1007,10 @@
     "skip": "Overslaan",
     "createNew": "Nieuw aanmaken",
     "overwrite": "Overschrijven"
+  },
+  "paymentFailedAlert": {
+    "title": "Betaling mislukt.",
+    "message": "Je abonnement is overgezet naar Gratis.",
+    "fixLink": "Facturering controleren en corrigeren"
   }
 }
