@@ -326,13 +326,33 @@
       "note": "Poiché questi pagamenti non vengono elaborati tramite il nostro sistema di pagamento automatico, attiviamo i piani manualmente e l'operazione può richiedere fino a 72 ore. Per evitare interruzioni del servizio, consigliamo di prepagare almeno 3-6 mesi di abbonamento.",
       "contactPrompt": "Hai un'altra domanda o vuoi semplicemente contattarci?",
       "contactUs": "Contattaci"
+    },
+    "conflict": {
+      "planExists": "Hai già un piano attivo su questo account, quindi non c'è nulla da acquistare. Ricarica questa pagina per visualizzarlo oppure contatta l'assistenza se non lo vedi ancora.",
+      "onHold": "Hai già un piano tariffario in attesa di pagamento. Aggiorna i dati della tua carta anziché effettuare un nuovo acquisto.",
+      "checkoutOpen": "Hai già una procedura di pagamento aperta. Completala lì, oppure riprova domani.",
+      "reopenCheckout": "Riapri la pagina di pagamento",
+      "checkoutInProgress": "È già in corso la creazione di una richiesta di pagamento. Riprova tra un attimo.",
+      "tryAgain": "Riprova"
     }
   },
   "subscription": {
     "title": "Sottoscrizione",
     "changePlan": "Piano di modifica",
     "status": "Stato",
-    "nextBillingDate": "Prossima data di fatturazione"
+    "nextBillingDate": "Prossima data di fatturazione",
+    "manageBilling": "Gestisci fatturazione",
+    "manageBillingFallback": "Avevi già un abbonamento in passato? Puoi gestire i tuoi dati di fatturazione in qualsiasi momento.",
+    "paymentFailed": {
+      "title": "Pagamento non riuscito",
+      "message": "Non è stato possibile elaborare il tuo ultimo pagamento, pertanto il tuo piano è stato convertito in Gratuito. Utilizza la sezione Gestisci fatturazione qui sopra per aggiornare il metodo di pagamento e ripristinare il tuo piano.",
+      "onHoldMessage": "Non è stato possibile elaborare il tuo ultimo pagamento, pertanto il tuo piano è stato convertito in Gratuito. Aggiorna i dati della tua carta per saldare il debito e ripristinare il tuo piano."
+    },
+    "updateCard": {
+      "error": "Impossibile aprire l'aggiornamento della carta",
+      "errorBody": "Si prega di riprovare più tardi.",
+      "button": "Aggiorna la tua carta"
+    }
   },
   "googleSheets": {
     "title": "Fogli Google",
@@ -987,5 +1007,10 @@
     "skip": "Saltare",
     "createNew": "Crea nuovo",
     "overwrite": "Sovrascrivi"
+  },
+  "paymentFailedAlert": {
+    "title": "Pagamento non riuscito.",
+    "message": "Il tuo piano è stato spostato nella categoria Gratuito.",
+    "fixLink": "Revisione e correzione della fatturazione"
   }
 }

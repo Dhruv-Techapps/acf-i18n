@@ -326,13 +326,33 @@
       "note": "Ces paiements n'étant pas traités automatiquement, nous activons les forfaits manuellement, ce qui peut prendre jusqu'à 72 heures. Afin d'éviter toute interruption de service, nous vous recommandons de payer d'avance au moins 3 à 6 mois.",
       "contactPrompt": "Vous avez une autre question, ou vous souhaitez simplement nous contacter ?",
       "contactUs": "Contactez-nous"
+    },
+    "conflict": {
+      "planExists": "Vous disposez déjà d'un abonnement actif sur ce compte ; aucun achat n'est donc nécessaire. Rechargez cette page pour l'afficher, ou contactez l'assistance si elle ne s'affiche toujours pas.",
+      "onHold": "Vous avez déjà un abonnement en attente de paiement. Mettez à jour votre carte au lieu d'en acheter un nouveau.",
+      "checkoutOpen": "Vous avez déjà une commande en cours. Finalisez-la là, ou réessayez demain.",
+      "reopenCheckout": "Rouvrir la page de paiement",
+      "checkoutInProgress": "Une commande est déjà en cours de création. Veuillez réessayer dans un instant.",
+      "tryAgain": "Essayer à nouveau"
     }
   },
   "subscription": {
     "title": "Abonnement",
     "changePlan": "Plan de changement",
     "status": "Statut",
-    "nextBillingDate": "Prochaine date de facturation"
+    "nextBillingDate": "Prochaine date de facturation",
+    "manageBilling": "Gérer la facturation",
+    "manageBillingFallback": "Vous aviez déjà un abonnement ? Gérez vos informations de facturation à tout moment.",
+    "paymentFailed": {
+      "title": "Échec du paiement",
+      "message": "Nous n'avons pas pu traiter votre dernier paiement ; votre abonnement est donc passé en version gratuite. Utilisez la section « Gérer la facturation » ci-dessus pour modifier votre mode de paiement et rétablir votre abonnement.",
+      "onHoldMessage": "Nous n'avons pas pu traiter votre dernier paiement ; votre abonnement est donc passé en mode gratuit. Veuillez mettre à jour vos informations de carte pour régler le montant dû et rétablir votre abonnement."
+    },
+    "updateCard": {
+      "error": "Impossible d'ouvrir la mise à jour de la carte",
+      "errorBody": "Veuillez réessayer plus tard.",
+      "button": "Mettez à jour votre carte"
+    }
   },
   "googleSheets": {
     "title": "Google Sheets",
@@ -987,5 +1007,10 @@
     "skip": "Sauter",
     "createNew": "Créer un nouveau",
     "overwrite": "Écraser"
+  },
+  "paymentFailedAlert": {
+    "title": "Le paiement a échoué.",
+    "message": "Votre forfait est passé à la version gratuite.",
+    "fixLink": "Vérifier et corriger la facturation"
   }
 }

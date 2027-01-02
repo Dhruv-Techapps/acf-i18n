@@ -326,13 +326,33 @@
       "note": "Da diese Zahlungen nicht über unseren automatisierten Checkout abgewickelt werden, aktivieren wir die Tarife manuell. Dies kann bis zu 72 Stunden dauern. Um eine Unterbrechung des Service zu vermeiden, empfehlen wir, mindestens 3–6 Monate im Voraus zu bezahlen.",
       "contactPrompt": "Haben Sie eine andere Frage oder möchten Sie einfach Kontakt aufnehmen?",
       "contactUs": "Kontaktieren Sie uns"
+    },
+    "conflict": {
+      "planExists": "Sie haben bereits einen aktiven Tarif für dieses Konto, daher müssen Sie nichts kaufen. Laden Sie diese Seite neu, um den Tarif zu sehen, oder kontaktieren Sie den Support, falls er weiterhin nicht angezeigt wird.",
+      "onHold": "Sie haben bereits einen Tarif, für den noch eine Zahlung aussteht. Aktualisieren Sie dort Ihre Karte, anstatt erneut zu kaufen.",
+      "checkoutOpen": "Sie haben bereits einen Bestellvorgang geöffnet. Schließen Sie ihn dort ab oder versuchen Sie es morgen erneut.",
+      "reopenCheckout": "Kasse erneut öffnen",
+      "checkoutInProgress": "Ein Bestellvorgang wird bereits erstellt. Bitte versuchen Sie es in Kürze erneut.",
+      "tryAgain": "Versuchen Sie es erneut"
     }
   },
   "subscription": {
     "title": "Abonnement",
     "changePlan": "Änderungsplan",
     "status": "Status",
-    "nextBillingDate": "Nächster Abrechnungstermin"
+    "nextBillingDate": "Nächster Abrechnungstermin",
+    "manageBilling": "Abrechnung verwalten",
+    "manageBillingFallback": "Hatten Sie schon einmal ein Abonnement? Verwalten Sie Ihre Rechnungsdaten jederzeit.",
+    "paymentFailed": {
+      "title": "Zahlung fehlgeschlagen",
+      "message": "Ihre letzte Zahlung konnte nicht verarbeitet werden, daher wurde Ihr Tarif auf „Kostenlos“ umgestellt. Nutzen Sie die Option „Abrechnung verwalten“ oben, um Ihre Zahlungsmethode zu aktualisieren und Ihren Tarif wiederherzustellen.",
+      "onHoldMessage": "Ihre letzte Zahlung konnte nicht verarbeitet werden, daher wurde Ihr Tarif auf „Kostenlos“ umgestellt. Aktualisieren Sie Ihre Kartendaten, um den ausstehenden Betrag zu begleichen und Ihren Tarif wiederherzustellen."
+    },
+    "updateCard": {
+      "error": "Das Kartenupdate konnte nicht geöffnet werden.",
+      "errorBody": "Bitte versuchen Sie es später noch einmal.",
+      "button": "Aktualisieren Sie Ihre Karte"
+    }
   },
   "googleSheets": {
     "title": "Google Tabellen",
@@ -987,5 +1007,10 @@
     "skip": "Überspringen",
     "createNew": "Neu erstellen",
     "overwrite": "Überschreiben"
+  },
+  "paymentFailedAlert": {
+    "title": "Zahlung fehlgeschlagen.",
+    "message": "Ihr Tarif wurde auf „Kostenlos“ umgestellt.",
+    "fixLink": "Rechnung prüfen und korrigieren"
   }
 }

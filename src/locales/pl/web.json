@@ -326,13 +326,33 @@
       "note": "Ponieważ te płatności nie są przetwarzane przez nasz system automatycznej płatności, włączamy plany ręcznie, co może zająć do 72 godzin. Aby uniknąć przerwy w świadczeniu usług, zalecamy dokonywanie przedpłat za co najmniej 3–6 miesięcy z góry.",
       "contactPrompt": "Masz inne pytanie lub po prostu chcesz się z nami skontaktować?",
       "contactUs": "Skontaktuj się z nami"
+    },
+    "conflict": {
+      "planExists": "Masz już aktywny plan na tym koncie, więc nie musisz nic kupować. Odśwież tę stronę, aby go zobaczyć, lub skontaktuj się z pomocą techniczną, jeśli nadal się nie wyświetla.",
+      "onHold": "Masz już plan oczekujący na płatność. Zaktualizuj w nim kartę, zamiast kupować ponownie.",
+      "checkoutOpen": "Masz już otwartą transakcję. Dokończ ją tam lub spróbuj ponownie jutro.",
+      "reopenCheckout": "Otwórz ponownie kasę",
+      "checkoutInProgress": "Płatność jest już tworzona. Spróbuj ponownie za chwilę.",
+      "tryAgain": "Spróbuj ponownie"
     }
   },
   "subscription": {
     "title": "Prenumerata",
     "changePlan": "Zmień plan",
     "status": "Status",
-    "nextBillingDate": "Następna data rozliczenia"
+    "nextBillingDate": "Następna data rozliczenia",
+    "manageBilling": "Zarządzaj rozliczeniami",
+    "manageBillingFallback": "Miałeś już subskrypcję? Zarządzaj swoimi danymi rozliczeniowymi w dowolnym momencie.",
+    "paymentFailed": {
+      "title": "Płatność nie powiodła się",
+      "message": "Nie mogliśmy przetworzyć Twojej ostatniej płatności, więc Twój plan został przeniesiony na plan bezpłatny. Skorzystaj z opcji „Zarządzaj rozliczeniami” powyżej, aby zaktualizować metodę płatności i przywrócić plan.",
+      "onHoldMessage": "Nie mogliśmy przetworzyć Twojej ostatniej płatności, więc Twój plan został przeniesiony na Bezpłatny. Zaktualizuj kartę, aby uregulować należną kwotę i przywrócić plan."
+    },
+    "updateCard": {
+      "error": "Nie można otworzyć aktualizacji karty",
+      "errorBody": "Spróbuj ponownie później.",
+      "button": "Zaktualizuj swoją kartę"
+    }
   },
   "googleSheets": {
     "title": "Arkusze Google",
@@ -987,5 +1007,10 @@
     "skip": "Pominąć",
     "createNew": "Utwórz nowy",
     "overwrite": "Przepisać"
+  },
+  "paymentFailedAlert": {
+    "title": "Płatność nie powiodła się.",
+    "message": "Twój plan został przeniesiony do wersji bezpłatnej.",
+    "fixLink": "Przejrzyj i napraw rozliczenia"
   }
 }
